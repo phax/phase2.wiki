@@ -1,5 +1,3 @@
-# News and noteworthy
-
 * v4.4.5 - work in progress
     * Added custom MIC matching handler to class `AS2ClientSettings` 
     * Added the possibility to provide a custom callback to receive the certificate used in class `AS2ClientSettings`
