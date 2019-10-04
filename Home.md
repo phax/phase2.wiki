@@ -11,7 +11,7 @@ To use the binary artefacts see [[Using]] page.
 Everything related to [[Running]] the solution can be found on that page.
 
 The different submodules are described separately
-* [[as2-lib|Submodule as2‐lib]]
+* [[as2-lib|Submodule as2‐lib]] - including the AS2 client
 * [[as2-partnership-mongodb|Submodule as2‐partnership‐mongodb]]
 * [[as2-servlet|Submodule as2‐servlet]]
 * [[as2-server|Submodule as2‐server]]
