@@ -1,4 +1,4 @@
-* v4.4.5 - work in progress
+* v4.4.5 - 2019-10-11
     * Updated to ph-web 9.1.4
     * Added custom MIC matching handler to class `AS2ClientSettings` 
     * Added the possibility to provide a custom callback to receive the certificate used in class `AS2ClientSettings`
