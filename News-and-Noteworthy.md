@@ -1,3 +1,6 @@
+* v4.4.6 - 2019-10-18
+    * Added a possibility to customize the "ReceiverModule" to send back the full exception or only the class name and and the message
+    * The "UserAgent" HTTP header now contains the version number of the as2-lib used
 * v4.4.5 - 2019-10-11
     * Updated to ph-web 9.1.4
     * Added custom MIC matching handler to class `AS2ClientSettings` 
