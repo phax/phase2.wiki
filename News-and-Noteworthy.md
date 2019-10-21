@@ -1,3 +1,5 @@
+* v4.4.7 - work in progress
+    * Simplified `ICertificateFactory` to work on `IBaseMessage`
 * v4.4.6 - 2019-10-18
     * Added a possibility to customize the "ReceiverModule" to send back the full exception or only the class name and and the message
     * The "UserAgent" HTTP header now contains the version number of the as2-lib used
