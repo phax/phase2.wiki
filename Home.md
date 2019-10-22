@@ -1,6 +1,6 @@
 Welcome to the as2-lib wiki!
 
-Latest version of as2-lib: **v4.4.6** from 2019-10-18
+Latest version of as2-lib: **v4.4.7** from 2019-10-22
 
 Read the [[News and Noteworthy aka Change Log|News and Noteworthy]].
 
@@ -15,6 +15,8 @@ The different submodules are described separately
 * [[as2-partnership-mongodb|Submodule as2‐partnership‐mongodb]]
 * [[as2-servlet|Submodule as2‐servlet]]
 * [[as2-server|Submodule as2‐server]]
+* [[as2-demo-webapp|Submodule as2‐demo-webapp]]
+* [[as2-demo-spring-boot|Submodule as2‐demo-spring-boot]]
 
 The description of the [[Configuration file]] is separate.
 

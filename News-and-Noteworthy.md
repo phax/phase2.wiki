@@ -1,5 +1,8 @@
-* v4.4.7 - work in progress
+* v4.4.7 - 2019-10-22
     * Simplified `ICertificateFactory` to work on `IBaseMessage`
+    * Fixed a missing HTTP header unification when using the async MDN (see [#97](https://github.com/phax/as2-lib/issues/97))
+    * The async MDN is no longer send in a separate thread but in the main thread of the processor, so that retry etc. works
+    * Fixed too much quoting when having path values inside of the attributes `pendingmdninfo` and `pendingmdn` (see [#97](https://github.com/phax/as2-lib/issues/97))
 * v4.4.6 - 2019-10-18
     * Added a possibility to customize the "ReceiverModule" to send back the full exception or only the class name and and the message
     * The "UserAgent" HTTP header now contains the version number of the as2-lib used
