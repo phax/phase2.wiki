@@ -1,3 +1,7 @@
+* v4.4.8 - work in progress
+    * Allowed absolute path with Windows drives for the attributes `pendingmdninfo` and `pendingmdn` (see [#97](https://github.com/phax/as2-lib/issues/97))
+    * Removed intermediate class `AbstractCertificateFactory`
+    * Made `CertificateFactory` thread-safe (and got rid of some synchronized)
 * v4.4.7 - 2019-10-22
     * Simplified `ICertificateFactory` to work on `IBaseMessage`
     * Fixed a missing HTTP header unification when using the async MDN (see [#97](https://github.com/phax/as2-lib/issues/97))
