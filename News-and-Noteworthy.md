@@ -4,6 +4,7 @@
     * Renamed `OpenAS2KeyStore` to `AS2KeyStore`
     * Got rid of the name `OpenAS2` internally
     * Renamed other exception to start with `AS2`
+    * Moved package `com.helger.as2lib.util.cert` to test-only
 * v4.4.8 - 2019-10-23
     * Allowed absolute path with Windows drives for the attributes `pendingmdninfo` and `pendingmdn` (see [#97](https://github.com/phax/as2-lib/issues/97))
     * Removed intermediate class `AbstractCertificateFactory`
