@@ -2,10 +2,12 @@
     * Renamed `OpenAS2Exception` to `AS2Exception`
     * Renamed `WrappedOpenAS2Exception` to `WrappedAS2Exception`
     * Renamed `OpenAS2KeyStore` to `AS2KeyStore`
+    * Renamed `DispositionException` to `AS2DispositionException`
+    * Renamed `HttpResponseException` to `AS2HttpResponseException`
     * Got rid of the name `OpenAS2` internally
     * Renamed other exception to start with `AS2`
     * Moved package `com.helger.as2lib.util.cert` to test-only
-    * The MDN payload parsing now honors the Content-Transfer-Encding (see [#100](https://github.com/phax/as2-lib/issues/100))
+    * The MDN payload parsing now honors the Content-Transfer-Encoding (see [#100](https://github.com/phax/as2-lib/issues/100))
 * v4.4.8 - 2019-10-23
     * Allowed absolute path with Windows drives for the attributes `pendingmdninfo` and `pendingmdn` (see [#97](https://github.com/phax/as2-lib/issues/97))
     * Removed intermediate class `AbstractCertificateFactory`
