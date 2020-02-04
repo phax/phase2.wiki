@@ -1,3 +1,5 @@
+* v4.5.1 - work in progress
+    * Extended `CertificateFactory` API
 * v4.5.0 - 2019-12-19
     * Renamed `OpenAS2Exception` to `AS2Exception`
     * Renamed `WrappedOpenAS2Exception` to `WrappedAS2Exception`
