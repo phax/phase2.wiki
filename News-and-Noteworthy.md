@@ -1,5 +1,6 @@
 * v4.5.1 - work in progress
     * Extended `CertificateFactory` API
+    * Fixed a small RFC 4130 compliance bug. In the formatting of the "Disposition" response header, a blank was missing in case of an error
 * v4.5.0 - 2019-12-19
     * Renamed `OpenAS2Exception` to `AS2Exception`
     * Renamed `WrappedOpenAS2Exception` to `WrappedAS2Exception`
