@@ -1,6 +1,6 @@
-* v4.5.2 - work in progress
+* v4.5.2 - 2020-02-07
     * Fixed passing the keystore password in the AS2 client if the keystore was provided as a byte array
-    * Sending less stacktraces in the MDN if an `AS2ProcessorException` was thrown 
+    * Sending less stack traces in the MDN if an `AS2ProcessorException` was thrown 
 * v4.5.1 - 2020-02-07
     * Extended `CertificateFactory` API
     * Fixed a small RFC 4130 compliance bug. In the formatting of the "Disposition" response header, a blank was missing in case of an error
