@@ -1,3 +1,5 @@
+* v4.5.3 - 2020-02-17
+    * Updated to ph-web 9.1.9
 * v4.5.2 - 2020-02-07
     * Fixed passing the keystore password in the AS2 client if the keystore was provided as a byte array
     * Sending less stack traces in the MDN if an `AS2ProcessorException` was thrown 
