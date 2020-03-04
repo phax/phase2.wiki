@@ -1,3 +1,5 @@
+* v4.5.4 - work in progress
+    * Fixed a resource leak that caused a lot of "bcMail" temporary files (see [#103](https://github.com/phax/as2-lib/issues/103))
 * v4.5.3 - 2020-02-17
     * Updated to ph-web 9.1.9
 * v4.5.2 - 2020-02-07
