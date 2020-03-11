@@ -1,5 +1,6 @@
 * v4.5.4 - work in progress
     * Fixed a resource leak that caused a lot of "bcMail" temporary files (see [#103](https://github.com/phax/as2-lib/issues/103))
+    * Fixed a problem with the `SelfFillingPartnershipFactory` if the instance survives multiple document exchanges to different partners (see [#99](https://github.com/phax/as2-lib/issues/99))
 * v4.5.3 - 2020-02-17
     * Updated to ph-web 9.1.9
 * v4.5.2 - 2020-02-07
