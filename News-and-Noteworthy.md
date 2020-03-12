@@ -1,4 +1,6 @@
-* v4.5.4 - work in progress
+* v4.5.5 - 2020-03-13
+    * Made a method non-final (see [#105](https://github.com/phax/as2-lib/issues/105))
+* v4.5.4 - 2020-03-12
     * Fixed a resource leak that caused a lot of "bcMail" temporary files (see [#103](https://github.com/phax/as2-lib/issues/103))
     * Fixed a problem with the `SelfFillingPartnershipFactory` if the instance survives multiple document exchanges to different partners (see [#99](https://github.com/phax/as2-lib/issues/99))
 * v4.5.3 - 2020-02-17
