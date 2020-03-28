@@ -1,3 +1,5 @@
+* v4.5.6 - work in progress
+    * Updated to ph-commons 9.4.0
 * v4.5.5 - 2020-03-13
     * Made a method non-final (see [#105](https://github.com/phax/as2-lib/issues/105))
 * v4.5.4 - 2020-03-12
