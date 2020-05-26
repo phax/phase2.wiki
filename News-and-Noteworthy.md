@@ -1,4 +1,5 @@
-* v4.5.6 - work in progress
+* v4.6.0 - work in progress
+    * Changed the Maven groupId to `com.helger.as2`
     * Updated to ph-commons 9.4.0
 * v4.5.5 - 2020-03-13
     * Made a method non-final (see [#105](https://github.com/phax/as2-lib/issues/105))
