@@ -25,6 +25,6 @@ See page [[Licensing]] for the licensing details.
 ---
 
 This project is used in my following other projects:
-  * **[as2-peppol-client](https://github.com/phax/as2-peppol-client)** - a stand alone AS2 client that is capable of sending [Peppol](http://www.peppol.eu) compliant e-Procurement documents.
-  * **[as2-peppol-servlet](https://github.com/phax/as2-peppol-servlet)** - integration into the Servlet specifications and for use with the [Peppol](http://www.peppol.eu) transport infrastructure including SBDH (Standard Business Document Header) handling.
-  * **[as2-peppol-server](https://github.com/phax/as2-peppol-server)** - a stand alone Servlet based server to receive [Peppol](http://www.peppol.eu) AS2 messages.
+  * **[as2-peppol-client](https://github.com/phax/as2-peppol)** - a stand alone AS2 client that is capable of sending [Peppol](http://www.peppol.eu) compliant e-Procurement documents.
+  * **[as2-peppol-servlet](https://github.com/phax/as2-peppol)** - integration into the Servlet specifications and for use with the [Peppol](http://www.peppol.eu) transport infrastructure including SBDH (Standard Business Document Header) handling.
+  * **[as2-peppol-server](https://github.com/phax/as2-peppol)** - a stand alone Servlet based server to receive [Peppol](http://www.peppol.eu) AS2 messages.
