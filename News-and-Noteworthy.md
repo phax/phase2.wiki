@@ -1,4 +1,4 @@
-* v4.6.0 - work in progress
+* v4.6.0 - 2020-05-27
     * Changed the Maven groupId to `com.helger.as2`
     * Updated to ph-commons 9.4.0
 * v4.5.5 - 2020-03-13
