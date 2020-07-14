@@ -1,3 +1,5 @@
+* v4.6.1 - work in progress
+    * Made AS2 version number customizable through `IAS2Session` (see [#111](https://github.com/phax/as2-lib/issues/111))
 * v4.6.0 - 2020-05-27
     * Changed the Maven groupId to `com.helger.as2`
     * Updated to ph-commons 9.4.0
