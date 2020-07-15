@@ -1,13 +1,14 @@
-* v4.6.1 - work in progress
-    * Made AS2 version number customizable through `IAS2Session` (see [#111](https://github.com/phax/as2-lib/issues/111))
+* v4.6.1 - 2020-07-15
+    * Made AS2 version number customizable through `IAS2Session` (see [issue #111](https://github.com/phax/as2-lib/issues/111))
+    * Tried to send Content-Length HTTP header (see [issue #109](https://github.com/phax/as2-lib/issues/109)) - experimental feature
 * v4.6.0 - 2020-05-27
     * Changed the Maven groupId to `com.helger.as2`
     * Updated to ph-commons 9.4.0
 * v4.5.5 - 2020-03-13
-    * Made a method non-final (see [#105](https://github.com/phax/as2-lib/issues/105))
+    * Made a method non-final (see [issue #105](https://github.com/phax/as2-lib/issues/105))
 * v4.5.4 - 2020-03-12
-    * Fixed a resource leak that caused a lot of "bcMail" temporary files (see [#103](https://github.com/phax/as2-lib/issues/103))
-    * Fixed a problem with the `SelfFillingPartnershipFactory` if the instance survives multiple document exchanges to different partners (see [#99](https://github.com/phax/as2-lib/issues/99))
+    * Fixed a resource leak that caused a lot of "bcMail" temporary files (see [issue #103](https://github.com/phax/as2-lib/issues/103))
+    * Fixed a problem with the `SelfFillingPartnershipFactory` if the instance survives multiple document exchanges to different partners (see [issue #99](https://github.com/phax/as2-lib/issues/99))
 * v4.5.3 - 2020-02-17
     * Updated to ph-web 9.1.9
 * v4.5.2 - 2020-02-07
@@ -26,18 +27,18 @@
     * Got rid of the name `OpenAS2` internally
     * Renamed other exception to start with `AS2`
     * Moved package `com.helger.as2lib.util.cert` to test-only
-    * The MDN payload parsing now honors the Content-Transfer-Encoding (see [#100](https://github.com/phax/as2-lib/issues/100))
+    * The MDN payload parsing now honors the Content-Transfer-Encoding (see [issue #100](https://github.com/phax/as2-lib/issues/100))
 * v4.4.8 - 2019-10-23
-    * Allowed absolute path with Windows drives for the attributes `pendingmdninfo` and `pendingmdn` (see [#97](https://github.com/phax/as2-lib/issues/97))
+    * Allowed absolute path with Windows drives for the attributes `pendingmdninfo` and `pendingmdn` (see [issue #97](https://github.com/phax/as2-lib/issues/97))
     * Removed intermediate class `AbstractCertificateFactory`
     * Made `CertificateFactory` thread-safe (and got rid of some synchronized)
     * Changed application name from `ph-OpenAS2` to `as2-lib`
     * Renamed `AS2ServletSession` to `AS2ServletXMLSession` (incompatible but should not effect outside code)
 * v4.4.7 - 2019-10-22
     * Simplified `ICertificateFactory` to work on `IBaseMessage`
-    * Fixed a missing HTTP header unification when using the async MDN (see [#97](https://github.com/phax/as2-lib/issues/97))
+    * Fixed a missing HTTP header unification when using the async MDN (see [issue #97](https://github.com/phax/as2-lib/issues/97))
     * The async MDN is no longer send in a separate thread but in the main thread of the processor, so that retry etc. works
-    * Fixed too much quoting when having path values inside of the attributes `pendingmdninfo` and `pendingmdn` (see [#97](https://github.com/phax/as2-lib/issues/97))
+    * Fixed too much quoting when having path values inside of the attributes `pendingmdninfo` and `pendingmdn` (see [issue #97](https://github.com/phax/as2-lib/issues/97))
 * v4.4.6 - 2019-10-18
     * Added a possibility to customize the "ReceiverModule" to send back the full exception or only the class name and and the message
     * The "UserAgent" HTTP header now contains the version number of the as2-lib used
@@ -49,21 +50,21 @@
     * Made the `IHTTPIncomingDumper` customizable per handler
     * Made `AS2ReceiveServlet` non final and moved initialization code to `init()`
     * The `as2-server` project was reintegrated into this repository for ease of maintenance
-    * Added new submodule `as2-demo-spring-boot` for a stub how to use `as2-lib` with Spring Boot (see [#96](https://github.com/phax/as2-lib/issues/96))
+    * Added new submodule `as2-demo-spring-boot` for a stub how to use `as2-lib` with Spring Boot (see [issue #96](https://github.com/phax/as2-lib/issues/96))
     * Fixed an issue with the `Content-Transfer-Encoding` and it is now more consistent
 * v4.4.4 - 2019-09-26
-    * Removed all information about the exception from the MDN (see [#94](https://github.com/phax/as2-lib/pull/94))
+    * Removed all information about the exception from the MDN (see [issue #94](https://github.com/phax/as2-lib/pull/94))
     * Updated to ph-commons 9.3.7
-    * Fixed another unintentional HTTP header values quoting and made it configurable for receiving modules (see [#95](https://github.com/phax/as2-lib/issues/95))
+    * Fixed another unintentional HTTP header values quoting and made it configurable for receiving modules (see [issue #95](https://github.com/phax/as2-lib/issues/95))
 * v4.4.3 - 2019-09-05
     * Fixed an unintended quoting of HTTP header values when reading an MDN
 * v4.4.2 - 2019-08-30
     * Updated to ph-commons 9.3.6
     * Changed Automatic-Module-Name of "as2-lib" to `com.helger.as2lib`
     * Changed Automatic-Module-Name of "as2-servlet" to `com.helger.as2servlet`
-    * The HTTP headers can now be automatically quoted correctly according to RFC 2616 chapter 2.2 (see [#92](https://github.com/phax/as2-lib/issues/92)) - must be explicitly enabled.
+    * The HTTP headers can now be automatically quoted correctly according to RFC 2616 chapter 2.2 (see [issue #92](https://github.com/phax/as2-lib/issues/92)) - must be explicitly enabled.
     * Internal API of `OpenAS2Exception` was changed in an incompatible way
-    * Trying to ensure correct line endings in MDNs (see [#90](https://github.com/phax/as2-lib/issues/90))
+    * Trying to ensure correct line endings in MDNs (see [issue #90](https://github.com/phax/as2-lib/issues/90))
     * By default exception stack traces are not send back in the MDN anymore
 * v4.4.1 - 2019-06-28
     * Extended `ICryptoHelper.verify` API to have a chance to retrieve the effective certificate
@@ -72,13 +73,13 @@
 * v4.4.0 - 2019-06-13
     * `AS2Client` correctly passes the keystore type to `CertificateFactory`
     * `AS2Client` can now handle read-only keystore that is provided as byte array
-    * Remove support for the old HttpUrlConnection, therefore making "large file support" the default (see [#87](https://github.com/phax/as2-lib/issues/87))
+    * Remove support for the old HttpUrlConnection, therefore making "large file support" the default (see [issue #87](https://github.com/phax/as2-lib/issues/87))
     * Removed all the "large file support" flags (incompatible)
-    * Improved MIC algorithm name matching (see [#75](https://github.com/phax/as2-lib/issues/75))
+    * Improved MIC algorithm name matching (see [issue #75](https://github.com/phax/as2-lib/issues/75))
     * Added support for deprecated signing algorithms `rsa-md5` and `rsa-sha1`
     * Updated to new Mendelson test certificates (key3 and key4 - see http://mendelson-e-c.com/node/3211)
-    * The `Content-Transfer-Encoding` value `base64` now works correctly (see [#71](https://github.com/phax/as2-lib/issues/71))
-    * Added a custom `IMICMatchingHandler` interface to `AS2SenderModule` and `AS2MDNReceiverHandler` (see [#59](https://github.com/phax/as2-lib/issues/59))
+    * The `Content-Transfer-Encoding` value `base64` now works correctly (see [issue #71](https://github.com/phax/as2-lib/issues/71))
+    * Added a custom `IMICMatchingHandler` interface to `AS2SenderModule` and `AS2MDNReceiverHandler` (see [issue #59](https://github.com/phax/as2-lib/issues/59))
     * Removed deprecated class `com.helger.as2lib.cert.PKCS12CertificateFactory`. Use `com.helger.as2lib.cert.CertificateFactory` instead - no functionality changes.
     * Removed some other deprecated methods as well.
     * Updated to ph-commons 9.3.4
@@ -87,7 +88,7 @@
     * The outgoing HTTP dumper does now have options to configure whether the comment, header and or payload should be dumped or not
 * v4.3.0 - 2019-05-17
     * Moved interface `IRefreshablePartnershipFactory` from project as2-server to this project
-    * Improved support for large file transmission - thanks to @zharpaz for the PR (see [#78](https://github.com/phax/as2-lib/pull/78))
+    * Improved support for large file transmission - thanks to @zharpaz for the PR (see [issue #78](https://github.com/phax/as2-lib/pull/78))
     * Removed class `AS2GlobalSettings`
     * Removed support for the system property `AS2.useSecureRandom`
 * v4.2.2 - 2019-03-21
@@ -98,30 +99,30 @@
 * v4.2.0 - 2018-11-21
     * Added support for large file transmission (using Apache HttpClient) - thanks to @zharpaz for the PRs :D
     * AS2 client now has the possibility to **not** request an MDN at all
-    * It's now possible to use a different Security Provider besides BouncyCastle (see [#52](https://github.com/phax/as2-lib/issues/52))
-    * Added workaround for bug in `HttpHeaderMap.addAllHeaders` (see [#48](https://github.com/phax/as2-lib/issues/48))
-    * Using the correct signing algorithm for the MIC, according to the partnership definitions (see [#50](https://github.com/phax/as2-lib/issues/50))
-    * Added new subproject `as2-demo-webapp` to provide a simple to use stub for a web application receiving AS2 messages (see [#36](https://github.com/phax/as2-lib/issues/36))
+    * It's now possible to use a different Security Provider besides BouncyCastle (see [issue #52](https://github.com/phax/as2-lib/issues/52))
+    * Added workaround for bug in `HttpHeaderMap.addAllHeaders` (see [issue #48](https://github.com/phax/as2-lib/issues/48))
+    * Using the correct signing algorithm for the MIC, according to the partnership definitions (see [issue #50](https://github.com/phax/as2-lib/issues/50))
+    * Added new subproject `as2-demo-webapp` to provide a simple to use stub for a web application receiving AS2 messages (see [issue #36](https://github.com/phax/as2-lib/issues/36))
     * Loading of keystores now also works from classpath by default. Based on https://github.com/phax/as2-peppol-server/issues/2
-    * Deprecated `AS2ClientRequest.setData (File)` in favour of `AS2ClientRequest.setData (File, Charset)` (see [#45](https://github.com/phax/as2-lib/issues/45))
-    * `Content-Type` handling was improved all over the place to avoid exception in case of error (see [#33](https://github.com/phax/as2-lib/issues/33))
+    * Deprecated `AS2ClientRequest.setData (File)` in favour of `AS2ClientRequest.setData (File, Charset)` (see [issue #45](https://github.com/phax/as2-lib/issues/45))
+    * `Content-Type` handling was improved all over the place to avoid exception in case of error (see [issue #33](https://github.com/phax/as2-lib/issues/33))
     * Added new class `HTTPIncomingDumperStreamBased`
-    * Calculating the MIC only if an MDN is requested (see [#58](https://github.com/phax/as2-lib/issues/58))
-    * Saved MDN uses OS specific newlines (see [#61](https://github.com/phax/as2-lib/issues/61))
+    * Calculating the MIC only if an MDN is requested (see [issue #58](https://github.com/phax/as2-lib/issues/58))
+    * Saved MDN uses OS specific newlines (see [issue #61](https://github.com/phax/as2-lib/issues/61))
     * Changed `IDynamicComponent` to have `attrs()` and not to be a `StringMap`
     * Added new encryption algorithms (AES with GCM padding)
     * Requires ph-web 9.0.5 or newer
     * Required ph-commons 9.1.8. to ensure case sensitive HTTP header names (see [ph-commons ä11](https://github.com/phax/ph-commons/issues/11))
-    * Storing the outgoing MIC as an attribute in the message (see [#74](https://github.com/phax/as2-lib/issues/74))
+    * Storing the outgoing MIC as an attribute in the message (see [issue #74](https://github.com/phax/as2-lib/issues/74))
 * v4.1.1 - 2018-07-27 - **please use only with ph-commons 9.1.4 or newer**
-    * The existence of just the header `Disposition-Notification-Options` without `Disposition-Notification-To` does not trigger MDN sending anymore (see [#42](https://github.com/phax/as2-lib/issues/42))
+    * The existence of just the header `Disposition-Notification-Options` without `Disposition-Notification-To` does not trigger MDN sending anymore (see [issue #42](https://github.com/phax/as2-lib/issues/42))
     * Fixed overwriting of existing `Content-Transfer-Encoding` when receiving messages.
     * Partnership attribute `blockerrormdn` is now only evaluated for MDNs that are created based on errors
-    * MDNs now also use the partner attribute `content_transfer_encoding` and `content_transfer_encoding_receive` (see [#43](https://github.com/phax/as2-lib/issues/43))
+    * MDNs now also use the partner attribute `content_transfer_encoding` and `content_transfer_encoding_receive` (see [issue #43](https://github.com/phax/as2-lib/issues/43))
 * v4.1.0 - 2018-06-20
     * The random parameters class now supports creating random values that are longer than 10 characters
     * Fixed OSGI ServiceProvider configuration
-    * Added support for new encryption algorithms (see [#38](https://github.com/phax/as2-lib/issues/38))
+    * Added support for new encryption algorithms (see [issue #38](https://github.com/phax/as2-lib/issues/38))
     * Added new system property `AS2.httpDumpDirectoryOutgoing` to easily dump outgoing transmissions
     * Renamed system property for dumping incoming HTTP transmissions from `AS2.httpDumpDirectory` to `AS2.httpDumpDirectoryIncoming` to avoid confusion. The old name can still be used but emits a warning.
     * Modules `MDNFileModule` and `MessageFileModule` now got a new attribute `charset` to define the charset to be used to dump the information. 
