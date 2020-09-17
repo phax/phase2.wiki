@@ -1,3 +1,5 @@
+* v4.6.2 - 2020-09-17
+    * Using Jakarta JAXB 2.3.3
 * v4.6.1 - 2020-07-15
     * Made AS2 version number customizable through `IAS2Session` (see [issue #111](https://github.com/phax/as2-lib/issues/111))
     * Tried to send Content-Length HTTP header (see [issue #109](https://github.com/phax/as2-lib/issues/109)) - experimental feature
