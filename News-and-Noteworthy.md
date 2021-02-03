@@ -1,5 +1,5 @@
-* v4.6.3 - work in progress
-    * Using a partition-save rename (see [issue #116](https://github.com/phax/as2-lib/issues/116))
+* v4.6.3 - 2020-09-22
+    * Using a partition-safe rename (see [issue #116](https://github.com/phax/as2-lib/issues/116))
 * v4.6.2 - 2020-09-17
     * Using Jakarta JAXB 2.3.3
 * v4.6.1 - 2020-07-15
