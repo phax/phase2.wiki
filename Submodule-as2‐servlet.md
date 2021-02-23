@@ -1,4 +1,5 @@
 A stand alone servlet that takes AS2 requests and handles them via a `AS2ServletReceiverModule`.
+Since v4.6.4 it also contains a Servlet to receive asynchronous MDNs.
 
 This sub-project is licensed under the Apache 2 License.
 
@@ -10,9 +11,9 @@ To use this project you have to do the following - all described in more detail 
   3. Create an AS2 configuration file and store it in a folder that is fully writable to your project. The details of the configuration files are described below.
   4. Create a key store file (e.g.) called `server-certs.p12` located in the same folder as the configuration file. The keystore type must be `PKCS12`. It must at least contain your private key. The path and the password of the keystore must be set in the AS2 configuration file.
 
-### WEB-INF/web.xml configuration  
+## WEB-INF/web.xml configuration for AS2 messages
 
-Example `WEB-INF/web.xml` configuration:
+Example `WEB-INF/web.xml` configuration for the AS2 receive servlet:
 
 ```xml
   <servlet>
@@ -32,3 +33,28 @@ Example `WEB-INF/web.xml` configuration:
 As you can see, a configuration file called `as2-server-data/as2-server-config.xml` is referenced as an `init-param` of the servlet. The name of the `init-param` must be `as2-servlet-config-filename`. Please make sure to insert the correct **absolute path** to the configuration file inside the `param-value` element.
 
 In this example the servlet is mapped to the path `/as2` meaning that messages must be targeted to this URL (e.g. `https://myserver/as2`). 
+
+## WEB-INF/web.xml configuration for AS2 asynchronous MDNs
+
+Note: this feature is introduced in v4.6.4
+
+Example `WEB-INF/web.xml` configuration for the AS2 MDN receive servlet:
+
+```xml
+  <servlet>
+    <servlet-name>AS2MDNReceiveServlet</servlet-name>
+    <servlet-class>com.helger.as2servlet.mdn.AS2MDNReceiveServlet</servlet-class>
+    <init-param>
+      <param-name>as2-servlet-config-filename</param-name>
+      <param-value>config/config.xml</param-value>
+    </init-param>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AS2MDNReceiveServlet</servlet-name>
+    <url-pattern>/as2mdn</url-pattern>
+  </servlet-mapping>
+```
+
+As you can see, a configuration file called `as2-server-data/as2-server-config.xml` is referenced as an `init-param` of the servlet. The name of the `init-param` must be `as2-servlet-config-filename`. Please make sure to insert the correct **absolute path** to the configuration file inside the `param-value` element. This is the same file as for the main `/as2` servlet
+
+In this example the servlet is mapped to the path `/as2mdn` meaning that messages must be targeted to this URL (e.g. `https://myserver/as2mdn`). 
