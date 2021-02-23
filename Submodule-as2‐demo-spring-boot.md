@@ -4,3 +4,5 @@ Run the project with Maven:
 ```shell
 mvn spring-boot:run
 ```
+
+If everything went smooth, the application is reachable locally at `http://localhost:8081`
