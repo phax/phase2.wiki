@@ -1,3 +1,6 @@
+* v4.6.4 - work in progress
+    * Added new servlet `AS2MDNReceiveServlet` to receive asynchronous MDNs
+    * Fixed a potential Exception if the "pending MDN Info" folder is not configured properly
 * v4.6.3 - 2020-09-22
     * Using a partition-safe rename (see [issue #116](https://github.com/phax/as2-lib/issues/116))
 * v4.6.2 - 2020-09-17
