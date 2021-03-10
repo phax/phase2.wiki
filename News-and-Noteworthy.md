@@ -1,6 +1,7 @@
-* v4.6.4 - work in progress
+* v4.6.4 - 2021-03-10
     * Added new servlet `AS2MDNReceiveServlet` to receive asynchronous MDNs
-    * Fixed a potential Exception if the "pending MDN Info" folder is not configured properly
+    * Fixed potential Exceptions if the "pending MDN Info" or "pending MDN" folder is not configured properly
+    * Extracted the class `AbstractCertificateFactory` to be more flexible in KeyStore handling for receiving.
 * v4.6.3 - 2020-09-22
     * Using a partition-safe rename (see [issue #116](https://github.com/phax/as2-lib/issues/116))
 * v4.6.2 - 2020-09-17
