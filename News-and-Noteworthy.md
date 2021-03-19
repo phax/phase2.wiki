@@ -1,3 +1,5 @@
+* v4.7.0 - work in progress
+    * Updated to ph-commons 10
 * v4.6.4 - 2021-03-10
     * Added new servlet `AS2MDNReceiveServlet` to receive asynchronous MDNs
     * Fixed potential Exceptions if the "pending MDN Info" or "pending MDN" folder is not configured properly
