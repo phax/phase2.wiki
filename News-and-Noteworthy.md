@@ -1,4 +1,4 @@
-* v4.7.0 - work in progress
+* v4.7.0 - 2021-03-22
     * Updated to ph-commons 10
 * v4.6.4 - 2021-03-10
     * Added new servlet `AS2MDNReceiveServlet` to receive asynchronous MDNs
