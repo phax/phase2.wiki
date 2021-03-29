@@ -1,3 +1,6 @@
+* v4.7.1 - work in progress
+    * Added new interface `IAS2OutgoingHttpCallback` that can be set in `AS2SenderModule` and `AsynchMDNSenderModule` to be invoked after HTTP calls
+    * Added new interface `IAS2IncomingMDNCallback` that can be set in `AS2SenderModule` and `AS2MDNReceiverHandler` to be invoked when an MDN is received
 * v4.7.0 - 2021-03-22
     * Updated to ph-commons 10
 * v4.6.4 - 2021-03-10
