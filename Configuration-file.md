@@ -4,6 +4,8 @@ A special XML configuration file must be used to configure the AS2 handling. It 
   * a reference to the keystore to be used (in element `certificates`)
   * a reference to a partnership factory (storing the exchange combinations) (in element `partnerships`)
   * a list of modules that are executed when a message is received (in elements `module`)
+  
+**Note:** Alternatively you can also use a code based configuration. See e.g. https://github.com/phax/as2-lib/blob/master/as2-servlet/src/test/java/com/helger/as2servlet/example/AS2ReceiveXServletHandlerCodeConfig.java for an example.
 
 Within a configuration file, the macro `%home%` is replaced with the parent directory of the configuration file. This replacement happens only when a value starts with `%home%`.
 
