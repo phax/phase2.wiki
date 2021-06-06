@@ -1,3 +1,5 @@
+* v4.7.2 - work in progress
+    * Deprecated class `ExceptionParameters` because it is not used
 * v4.7.1 - 2021-03-30
     * Added new interface `IAS2OutgoingHttpCallback` that can be set in `AS2SenderModule` and `AsynchMDNSenderModule` to be invoked after HTTP calls
     * Added new interface `IAS2IncomingMDNCallback` that can be set in `AS2SenderModule` and `AS2MDNReceiverHandler` to be invoked when an MDN is received

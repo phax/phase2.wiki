@@ -75,3 +75,33 @@ Complete example configuration file:
   </processor>
 </openas2>
 ```
+
+All the elements between `$...$` is replaced with actual message content.
+Each element is split by dots, and is explained below:
+* `date` - date related parameters
+    * `xxx` - contains the Java date time formatter string - see https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html for a detailed explanation
+* `msg` - message related parameters
+    * `sender` - contains sender parameters
+        * Example: `msg.sender.as2_id` - access the parameter `as2_id` of the message sender
+    * `receiver` - contains receiver parameters
+        * Example: `msg.receiver.as2_id` - access the parameter `as2_id` of the message receiver
+    * `attributes` - contains internal attributes. Key names are case sensitive.
+        * Example: `msg.attributes.as2_url` - access the attribute `as2_url` containing the target URL of a message
+    * `headers` - contains HTTP headers. If a header occurs more than once, each value is printed delimited by `, `. Header names are case-insensitive.
+        * Example: `msg.headers.host` - access the HTTP header `host`
+    * `content-disposition.filename` - special case that contains the `filename` attribute from the `Content-Disposition` header.
+* `mdn` - message MDN related parameters
+    * `sender` - contains sender parameters
+        * Example: `mdn.sender.as2_id` - access the parameter `as2_id` of the MDN sender
+    * `receiver` - contains receiver parameters
+        * Example: `mdn.receiver.as2_id` - access the parameter `as2_id` of the MDN receiver
+    * `attributes` - contains internal attributes. Key names are case sensitive.
+        * Example: `mdn.attributes.DISPOSITION` - access the attribute `DISPOSITION` containing the disposition of an async MDN.
+    * `headers` - contains HTTP headers. If a header occurs more than once, each value is printed delimited by `, `. Header names are case-insensitive.
+        * Example: `mdn.headers.host` - access the HTTP header `host`
+    * `text` - contains the MDN payload as a string
+        * Example: `mdn.text.anything` - access the MDN payload. Note the `anything` value can really be anything but MUST be provided.
+    * `msg` - contains the message related parameter (see above)
+        * Example: `mdn.msg.sender.as2_id` - access the parameter `as2_id` of the message sender
+* `rand` - random values
+    * `xxx` - create a random number with `n` digits (where `n` is the number of `x` in the value). For a example to create a random number between 00 and 99 use `xx` whereas for a random number between 00000 and 99999 use `xxxxx`. Leading zeroes are always kept.
