@@ -1,5 +1,5 @@
 A stand alone servlet that takes AS2 requests.
-Incoming messages are internally handled via a `AS2ServletReceiverModule` that MUST be configured in the [Configuration file].
+Incoming messages are internally handled via a `AS2ServletReceiverModule` that MUST be configured in the [[Configuration file]].
 
 Since v4.6.4 it also contains a Servlet to receive asynchronous MDNs.
 
