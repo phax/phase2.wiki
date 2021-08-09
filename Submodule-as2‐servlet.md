@@ -40,7 +40,7 @@ In this example the servlet is mapped to the path `/as2` meaning that messages m
 ### Using with an inline configuration instead of a file
 
 To not use the servlet with the file based configuration follow these steps:
-1. Create a new subclass of `AbstractAS2ReceiveXServletHandler` and overwrite `createAS2Session` to return the `AS2Session` that uses the keystore you like
+1. Create a new subclass of `AbstractAS2ReceiveXServletHandler` and overwrite `createAS2Session` to return the `AS2Session` that uses the keystore you like. An example can be found in https://github.com/phax/as2-lib/blob/master/as2-servlet/src/test/java/com/helger/as2servlet/example/AS2ReceiveXServletHandlerCodeConfig.java
 2. Copy the `AS2ReceiveServlet` to a new class and replace the instantiation of `AS2ReceiveXServletHandlerFileBasedConfig` with the instance of your handler
 3. Reference the new servlet in the `WEB-INF/web.xml` file
 
