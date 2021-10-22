@@ -1,7 +1,7 @@
 * v4.8.0 - work in progress
     * Deprecated class `ExceptionParameters` because it is not used
     * Simplified the `IAS2InputStreamProvider` interface in a backwards incompatible way
-    * Changed the handling of incoming messages in the Servlet to handle large files (see [issue #123](https://github.com/phax/as2-lib/issues/123))
+    * Changed the handling of incoming messages in the Servlet to handle large files (see [issue #123](https://github.com/phax/as2-lib/issues/123)) - thanks [@ihudedi](https://github.com/ihudedi)
 * v4.7.1 - 2021-03-30
     * Added new interface `IAS2OutgoingHttpCallback` that can be set in `AS2SenderModule` and `AsynchMDNSenderModule` to be invoked after HTTP calls
     * Added new interface `IAS2IncomingMDNCallback` that can be set in `AS2SenderModule` and `AS2MDNReceiverHandler` to be invoked when an MDN is received
