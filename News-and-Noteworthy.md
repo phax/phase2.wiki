@@ -1,4 +1,4 @@
-* v4.8.0 - work in progress
+* v4.8.0 - 2021-10-25
     * Deprecated class `ExceptionParameters` because it is not used
     * Simplified the `IAS2InputStreamProvider` interface in a backwards incompatible way
     * Changed the handling of incoming messages in the Servlet to handle large files. See [issue #123](https://github.com/phax/as2-lib/issues/123) - thanks [@ihudedi](https://github.com/ihudedi)
