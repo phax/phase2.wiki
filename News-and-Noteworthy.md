@@ -1,3 +1,5 @@
+* v4.9.0 - work in progress
+    * Removed the usage of Serializable - it was never fully working and only adds complexity
 * v4.8.0 - 2021-10-25
     * Deprecated class `ExceptionParameters` because it is not used
     * Simplified the `IAS2InputStreamProvider` interface in a backwards incompatible way
