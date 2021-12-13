@@ -1,5 +1,5 @@
-* v4.9.0 - work in progress
-    * Removed the usage of Serializable - it was never fully working and only adds complexity
+* v4.9.0 - 2021-12-13
+    * Removed the usage of `Serializable` where not needed - it was never fully working and only adds complexity
     * Renamed interface `IAS2InputStreamProvider` to `IAS2HttpRequestDataProvider`
     * Fixed the processing of the incoming HTTP data when the Servlet was used. See [issue #131](https://github.com/phax/as2-lib/issues/131)
 * v4.8.0 - 2021-10-25
