@@ -1,4 +1,5 @@
 * v4.9.0 - 2021-12-13
+    * Updated to Log4J 2.15.0 to circumvent CVE-2021-44228
     * Removed the usage of `Serializable` where not needed - it was never fully working and only adds complexity
     * Renamed interface `IAS2InputStreamProvider` to `IAS2HttpRequestDataProvider`
     * Fixed the processing of the incoming HTTP data when the Servlet was used. See [issue #131](https://github.com/phax/as2-lib/issues/131)
