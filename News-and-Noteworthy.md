@@ -1,3 +1,5 @@
+* v4.9.1 - 2021-12-21
+    * Updated to Log4J 2.17.0 to circumvent CVE-2021-45046 and CVE-2021-45105
 * v4.9.0 - 2021-12-13
     * Updated to Log4J 2.15.0 to circumvent CVE-2021-44228
     * Removed the usage of `Serializable` where not needed - it was never fully working and only adds complexity
