@@ -1,10 +1,13 @@
+* v4.9.2 - 2021-12-30
+    * Updated to Log4J 2.17.1 to circumvent CVE-2021-44832
+    * Avoid double wrapping of `AS2DispositionException`. See [issue #130](https://github.com/phax/as2-lib/issues/130). Thanks @ihudedi
 * v4.9.1 - 2021-12-21
     * Updated to Log4J 2.17.0 to circumvent CVE-2021-45046 and CVE-2021-45105
 * v4.9.0 - 2021-12-13
     * Updated to Log4J 2.15.0 to circumvent CVE-2021-44228
     * Removed the usage of `Serializable` where not needed - it was never fully working and only adds complexity
     * Renamed interface `IAS2InputStreamProvider` to `IAS2HttpRequestDataProvider`
-    * Fixed the processing of the incoming HTTP data when the Servlet was used. See [issue #131](https://github.com/phax/as2-lib/issues/131)
+    * Fixed the processing of the incoming HTTP data when the Servlet was used. See [issue #131](https://github.com/phax/as2-lib/issues/131). Thanks @vansh-flexe and @kem-flexe
 * v4.8.0 - 2021-10-25
     * Deprecated class `ExceptionParameters` because it is not used
     * Simplified the `IAS2InputStreamProvider` interface in a backwards incompatible way
