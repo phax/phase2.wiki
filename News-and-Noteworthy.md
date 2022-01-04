@@ -1,3 +1,8 @@
+* v4.10.0 - 2022-01-04
+    * Changed the type of "causes" in `AS2ProessorException` from `Throwable` to `AS2Exception`
+    * Improved the Exception handling for `AS2DispositionException`. See [issue #130](https://github.com/phax/as2-lib/issues/130). Thanks @ihudedi
+    * Removed the member "source file" from class `AS2Exception`
+    * Using less setters for Exception members - bad style
 * v4.9.2 - 2021-12-30
     * Updated to Log4J 2.17.1 to circumvent CVE-2021-44832
     * Avoid double wrapping of `AS2DispositionException`. See [issue #130](https://github.com/phax/as2-lib/issues/130). Thanks @ihudedi
