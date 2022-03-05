@@ -1,3 +1,5 @@
+* v4.10.1 - 2022-03-05
+    * Added support for the partnership attribute `remove_cms_algorithm_protect_attr`. See [issue #137](https://github.com/phax/as2-lib/issues/137). Thanks @dang-osu
 * v4.10.0 - 2022-01-04
     * Changed the type of "causes" in `AS2ProessorException` from `Throwable` to `AS2Exception`
     * Improved the Exception handling for `AS2DispositionException`. See [issue #130](https://github.com/phax/as2-lib/issues/130). Thanks @ihudedi
