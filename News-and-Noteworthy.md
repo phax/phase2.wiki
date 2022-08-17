@@ -1,6 +1,8 @@
-* v4.10.2 - work in progress
+* v4.11.0 - work in progress
+    * Updated to Apache Http Client v5.x for the underlying HTTP transport
     * Made the reading and writing of the async MDN info file more generic, so that it does not rely on the hard disc
     * Added new signing algorithm "RSA PKCS #1 v1.5 Signature with SHA-3". See [PR #138](https://github.com/phax/as2-lib/pull/138). Thanks @enif77
+    * Changed the public methods to configure timeouts to use the new APIs
 * v4.10.1 - 2022-03-05
     * Added support for the partnership attribute `remove_cms_algorithm_protect_attr`. See [issue #137](https://github.com/phax/as2-lib/issues/137). Thanks @dang-osu
     * Improved some execution order in case of error. See [issue #135](https://github.com/phax/as2-lib/issues/135). Thanks @ihudedi
