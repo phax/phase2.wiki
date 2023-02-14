@@ -3,6 +3,16 @@
     * Updated to ph-commons 11
     * Using **Servlet API 4.0.1** as the baseline: **JakartaEE 8, Java 11+, Apache Tomcat v9.x, Jetty 10.0.x**
     * Fixed an error that did not print the transferred bytes correctly (`AS2 Message transferred X bytes in Y seconds at Z KBps`)
+    * Removed the signing algorithm from [PR #138](https://github.com/phax/as2-lib/pull/138) again because it didn't work out fully
+    * Added new signing algorithms:
+        * `rsassa-pss-sha-224` - RSASSA-PSS with digest algorithm SHA224 (`sha-224`)
+        * `rsassa-pss-sha-256` - RSASSA-PSS with digest algorithm SHA256 (`sha-256`)
+        * `rsassa-pss-sha-384` - RSASSA-PSS with digest algorithm SHA384 (`sha-384`)
+        * `rsassa-pss-sha-512` - RSASSA-PSS with digest algorithm SHA512 (`sha-512`)
+        * `rsassa-pss-sha3-224` - RSASSA-PSS with digest algorithm SHA3-224 (`sha3-224`)
+        * `rsassa-pss-sha3-256` - RSASSA-PSS with digest algorithm SHA3-256 (`sha3-256`)
+        * `rsassa-pss-sha3-384` - RSASSA-PSS with digest algorithm SHA3-384 (`sha3-384`)
+        * `rsassa-pss-sha3-512` - RSASSA-PSS with digest algorithm SHA3-512 (`sha3-512`)
 * v4.11.0 - 2022-08-17
     * Updated to Apache Http Client v5.x for the underlying HTTP transport
     * Made the reading and writing of the async MDN info file more generic, so that it does not rely on the hard disc
