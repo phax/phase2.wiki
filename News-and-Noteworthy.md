@@ -2,6 +2,8 @@
     * Using Java 11 as the baseline
     * Updated to ph-commons 11
     * Using **Servlet API 4.0.1** as the baseline: **JakartaEE 8, Java 11+, Apache Tomcat v9.x, Jetty 10.0.x**
+    * Using Jakarta Mail 2.0.1 (because Bouncycastle is not yet available for Eclipse Angus)
+    * Using Jakarta Activation 2.0.1
     * Fixed an error that did not print the transferred bytes correctly (`AS2 Message transferred X bytes in Y seconds at Z KBps`)
     * Removed the signing algorithm from [PR #138](https://github.com/phax/as2-lib/pull/138) again because it didn't work out fully
     * Added new signing algorithms:
