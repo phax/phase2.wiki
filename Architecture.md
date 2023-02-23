@@ -9,6 +9,7 @@ An AS2 session encapsulates message processor, handling modules, certificate man
 Usually an application uses exactly one AS2 Session but you may operate multiple of them in parallel.
 
 The configuration of the AS2 Session can be done via a [[Configuration file]] or can also be done programmatically. 
+See https://github.com/phax/as2-lib/blob/master/as2-servlet/src/test/java/com/helger/as2servlet/example/AS2ReceiveXServletHandlerCodeConfig.java for an example how to initialize the session programmatically. 
 
 ## Message Processor
 
