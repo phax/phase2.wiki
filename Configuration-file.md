@@ -7,6 +7,8 @@ A special XML configuration file must be used to configure the AS2 handling. It 
   
 **Note:** Alternatively you can also use a code based configuration. See e.g. https://github.com/phax/as2-lib/blob/master/as2-servlet/src/test/java/com/helger/as2servlet/example/AS2ReceiveXServletHandlerCodeConfig.java for an example.
 
+See page [[Architecture]] for the description of the different modules.
+
 Within a configuration file, the macro `%home%` is replaced with the parent directory of the configuration file. This replacement happens only when a value starts with `%home%`.
 
 Complete example configuration file:

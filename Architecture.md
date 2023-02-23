@@ -28,44 +28,58 @@ An MP can have multiple instances of the same module with different configuratio
 
 The following MP modules are available, grouped by their use case:
 
-* Receiving AS2 message
-    * `com.helger.as2lib.processor.receiver.AS2ReceiverModule` - the active main module in `as2-lib`. Uses the `AS2ReceiverHandler` for the main actions.
-        * May trigger the actions `sendmdn`, `storemdn`, `validate-before-store`, `store`, `validate-after-store`
-    * `com.helger.as2servlet.util.AS2ServletReceiverModule` - a specialized version to be used only in Servlet-based environments in `as2-servlet` (made "non-active)
-        * May trigger the same actions as `AS2ReceiverModule`
-    * `com.helger.as2.webapp.module.ConfigurableAS2ServletReceiverModule` - example code showing how the `AS2ReceiverHandler` can easily be customized in `as2-demo-webapp`.
-        * May trigger the same actions as `AS2ReceiverModule`
-* Receiving asynchronous MDN messages
-    * `com.helger.as2lib.processor.receiver.AS2MDNReceiverModule` - the active main module in `as2-lib`. Uses the `AS2MDNReceiverHandler` for the main actions.
-        * May trigger the action `storemdn`
-    * `com.helger.as2servlet.util.AS2ServletMDNReceiverModule` - a specialized version to be used only in Servlet-based environments in `as2-servlet` (made "non-active)
-        * May trigger the same actions as `AS2MDNReceiverModule`
-    * `com.helger.as2.webapp.module.ConfigurableAS2MDNServletReceiverModule` - example code showing how the `AS2MDNReceiverHandler` can easily be customized in `as2-demo-webapp`.
-        * May trigger the same actions as `AS2MDNReceiverModule`
-* Send AS2 messages
-    * `com.helger.as2lib.processor.sender.AS2SenderModule` - the main module in `as2-lib` for sending AS2 message. It also deals with the reception of synchronous MDN messages.
-        * Handles the action `send` for `AS2Message` objects
-        * May trigger the action `storemdn`
-    * `com.helger.as2lib.processor.receiver.AS2DirectoryPollingModule` - An active module that checks for updates in a file system directory and then triggers the sending of a message. Note: yes, the namespace name of this class is wrong - should be `sending` instead of `receiving`.
-        * May trigger the actions `send`
-* Send asynchronous MDN messages
-    * `com.helger.as2lib.processor.sender.AsynchMDNSenderModule` - the main modules in `as2-lib` to send asynchronous MDN messages.
-        * Handles the action `sendmdn` for `AS2Message` objects 
-        * May trigger the action `storemdn`
-* Resending of AS2 messages in case previous transmissions failed
-    * `com.helger.as2lib.processor.resender.DirectoryResenderModule` - An active module that checks for updates in a file system directory and tries to re-send an AS2 message from there
-        * Handles the action `resend`
-        * May trigger the action `send` or a customizable action 
-    * `com.helger.as2lib.processor.resender.InMemoryResenderModule` - An active module that keeps failed message in memory and tries to resend them
-        * Handles the action `resend`
-        * May trigger the action `send` or a customizable action 
-    * `com.helger.as2lib.processor.resender.ImmediateResenderModule` - A module that immediately tries to resend the message without any delay
-        * Handles the action `resend`
-        * May trigger the action `send` or a customizable action 
-* Storing AS2 messages
-    * `com.helger.as2lib.processor.storage.MessageFileModule` - stores AS2 messages and optionally the header data to disk in `as2-lib`
-        * Handles the action `store`
-    * `com.helger.as2lib.processor.storage.MDNFileModule` - stores MDN messages and header data to disk in `as2-lib`
-        * Handles the action `storemdn`
+### Receiving AS2 message
+
+* `com.helger.as2lib.processor.receiver.AS2ReceiverModule` - the active main module in `as2-lib`. Uses the `AS2ReceiverHandler` for the main actions.
+    * May trigger the actions `sendmdn`, `storemdn`, `validate-before-store`, `store`, `validate-after-store`
+* `com.helger.as2servlet.util.AS2ServletReceiverModule` - a specialized version to be used only in Servlet-based environments in `as2-servlet` (made "non-active)
+    * May trigger the same actions as `AS2ReceiverModule`
+* `com.helger.as2.webapp.module.ConfigurableAS2ServletReceiverModule` - example code showing how the `AS2ReceiverHandler` can easily be customized in `as2-demo-webapp`.
+    * May trigger the same actions as `AS2ReceiverModule`
+
+### Receiving asynchronous MDN messages
+
+* `com.helger.as2lib.processor.receiver.AS2MDNReceiverModule` - the active main module in `as2-lib`. Uses the `AS2MDNReceiverHandler` for the main actions.
+    * May trigger the action `storemdn`
+* `com.helger.as2servlet.util.AS2ServletMDNReceiverModule` - a specialized version to be used only in Servlet-based environments in `as2-servlet` (made "non-active)
+    * May trigger the same actions as `AS2MDNReceiverModule`
+* `com.helger.as2.webapp.module.ConfigurableAS2MDNServletReceiverModule` - example code showing how the `AS2MDNReceiverHandler` can easily be customized in `as2-demo-webapp`.
+    * May trigger the same actions as `AS2MDNReceiverModule`
+
+### Send AS2 messages
+
+* `com.helger.as2lib.processor.sender.AS2SenderModule` - the main module in `as2-lib` for sending AS2 message. It also deals with the reception of synchronous MDN messages.
+    * Handles the action `send` for `AS2Message` objects
+    * May trigger the action `storemdn`
+* `com.helger.as2lib.processor.receiver.AS2DirectoryPollingModule` - An active module that checks for updates in a file system directory and then triggers the sending of a message. Note: yes, the namespace name of this class is wrong - should be `sending` instead of `receiving`.
+    * May trigger the actions `send`
+    
+The sending of AS2 messages may be achieved via such modules, if e.g. polling is activated.
+Alternatively the sending of AS2 messages can also be triggered on the fly as described in page [[sending AS2 messages]].
+
+### Send asynchronous MDN messages
+
+* `com.helger.as2lib.processor.sender.AsynchMDNSenderModule` - the main modules in `as2-lib` to send asynchronous MDN messages.
+    * Handles the action `sendmdn` for `AS2Message` objects 
+    * May trigger the action `storemdn`
+
+### Resending of AS2 messages in case previous transmissions failed
+
+* `com.helger.as2lib.processor.resender.DirectoryResenderModule` - An active module that checks for updates in a file system directory and tries to re-send an AS2 message from there
+    * Handles the action `resend`
+    * May trigger the action `send` or a customizable action 
+* `com.helger.as2lib.processor.resender.InMemoryResenderModule` - An active module that keeps failed message in memory and tries to resend them
+    * Handles the action `resend`
+    * May trigger the action `send` or a customizable action 
+* `com.helger.as2lib.processor.resender.ImmediateResenderModule` - A module that immediately tries to resend the message without any delay
+    * Handles the action `resend`
+    * May trigger the action `send` or a customizable action 
+
+### Storing AS2 messages
+
+* `com.helger.as2lib.processor.storage.MessageFileModule` - stores AS2 messages and optionally the header data to disk in `as2-lib`
+    * Handles the action `store`
+* `com.helger.as2lib.processor.storage.MDNFileModule` - stores MDN messages and header data to disk in `as2-lib`
+    * Handles the action `storemdn`
 
 Custom MP modules handling custom actions may be implemented.
