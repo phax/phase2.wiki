@@ -1,6 +1,6 @@
 Welcome to the as2-lib wiki!
 
-Latest version of as2-lib: **v4.11.0** from 2022-08-17
+Latest version of as2-lib: **v5.0.0** from 2023-02-19
 
 Read the [[News and Noteworthy aka Change Log|News and Noteworthy]].
 
@@ -8,7 +8,7 @@ Build system related things are available in [[Building]].
 
 To use the binary artefacts see [[Using]] page.
 
-Everything related to [[Running]] the solution can be found on that page.
+Everything related to [[Running]] (executing) the solutions can be found on that page.
 
 The different submodules are described separately
 * [[as2-lib|Submodule as2‐lib]] - including the AS2 client
@@ -24,7 +24,11 @@ See page [[Licensing]] for the licensing details.
 
 ---
 
-This project is used in my following other projects:
-  * **[as2-peppol-client](https://github.com/phax/as2-peppol)** - a stand alone AS2 client that is capable of sending [Peppol](http://www.peppol.eu) compliant e-Procurement documents.
-  * **[as2-peppol-servlet](https://github.com/phax/as2-peppol)** - integration into the Servlet specifications and for use with the [Peppol](http://www.peppol.eu) transport infrastructure including SBDH (Standard Business Document Header) handling.
-  * **[as2-peppol-server](https://github.com/phax/as2-peppol)** - a stand alone Servlet based server to receive [Peppol](http://www.peppol.eu) AS2 messages.
+This project is used in the following **archived** projects that were used to exchange messages in Peppol:
+
+* **[as2-peppol-client](https://github.com/phax/as2-peppol)** - a stand alone AS2 client that is capable of sending [Peppol](http://www.peppol.eu) compliant e-Procurement documents.
+* **[as2-peppol-servlet](https://github.com/phax/as2-peppol)** - integration into the Servlet specifications and for use with the [Peppol](http://www.peppol.eu) transport infrastructure including SBDH (Standard Business Document Header) handling.
+* **[as2-peppol-server](https://github.com/phax/as2-peppol)** - a stand alone Servlet based server to receive [Peppol](http://www.peppol.eu) AS2 messages.
+
+Peppol switched protocol to AS4 that's why it was discontinued.
+  

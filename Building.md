@@ -1,10 +1,11 @@
 ## Building in general
 
-In the below commands `x.y.z` denotes the effective version number (like `4.4.5`).
+In the below commands `x.y.z` denotes the effective version number (like `5.0.0`).
 
 This project is build with [Apache Maven 3.x](https://maven.apache.org). Simply call `mvn clean install` and you will end up with a JAR/WAR files in the respective `target` directories of the submodules.
 
-All projects require Java 1.8 or higher for building and running. They are tested with several OpenJDK versions on Travis: https://travis-ci.com/phax/as2-lib
+All projects require Java 11 or higher for building and running.
+The last version using Java 1.8 was 4.11.0.
 
 The `as2-partnership-mongodb` sub-project downloads an embedded MongoDB from the official web site and extracts it for testing. If this makes problems specify the `-DskipTests=true` commandline parameter when invoking Maven, to ignore all tests.
 
