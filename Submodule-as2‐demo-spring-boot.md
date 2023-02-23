@@ -23,4 +23,14 @@ If everything went smooth, the application is reachable locally at `http://local
         * This Servlet and the respective handler class need to be used in your application
     * The class also registers a second Servlet at path `/as2mdn` that is able to receive asynchronous AS2 MDNs
         * If your scenario only uses synchronous MDNs you don't need that servlet
-  
+ 
+## Sending
+
+Sending of messages is totally independent of Spring Boot. See [[sending AS2 messages]] for details. 
+
+## Receiving
+
+Receiving is done via the default Java Servlet interface, at the path `/as2` (when following the example application).
+The main handling of received messages happens via the handlers defined in the [[configuration file]].
+By default incoming files are written via class `MessageFileModule` to a folder on disk. If you want to do something else, you have to implement your own handler class.
+ 
