@@ -28,7 +28,7 @@ An MP can have multiple instances of the same module with different configuratio
 
 The following MP modules are available, grouped by their use case:
 
-### Receiving AS2 message
+### Receiving AS2 messages
 
 * `com.helger.as2lib.processor.receiver.AS2ReceiverModule` - the active main module in `as2-lib`. Uses the `AS2ReceiverHandler` for the main actions.
     * May trigger the actions `sendmdn`, `storemdn`, `validate-before-store`, `store`, `validate-after-store`
@@ -50,7 +50,7 @@ The following MP modules are available, grouped by their use case:
 
 * `com.helger.as2lib.processor.sender.AS2SenderModule` - the main module in `as2-lib` for sending AS2 message. It also deals with the reception of synchronous MDN messages.
     * Handles the action `send` for `AS2Message` objects
-    * May trigger the action `storemdn`
+    * May trigger the actions `storemdn`, `resend`
 * `com.helger.as2lib.processor.receiver.AS2DirectoryPollingModule` - An active module that checks for updates in a file system directory and then triggers the sending of a message. Note: yes, the namespace name of this class is wrong - should be `sending` instead of `receiving`.
     * May trigger the actions `send`
     
@@ -61,7 +61,7 @@ Alternatively the sending of AS2 messages can also be triggered on the fly as de
 
 * `com.helger.as2lib.processor.sender.AsynchMDNSenderModule` - the main modules in `as2-lib` to send asynchronous MDN messages.
     * Handles the action `sendmdn` for `AS2Message` objects 
-    * May trigger the action `storemdn`
+    * May trigger the actions `storemdn`, `resend`
 
 ### Resending of AS2 messages in case previous transmissions failed
 
