@@ -20,6 +20,7 @@ If everything went smooth, the application is reachable locally at `http://local
     * The class registers a Servlet at path `/as2` that is able to receive the main AS2 messages
         * It will take the configuration from the above mentioned AS2 session
         * When receiving a message, it will call the Java modules (not Java 11 modules - just AS2 handler modules) defined in the [[configuration file]]
+        * This Servlet and the respective handler class need to be used in your application
     * The class also registers a second Servlet at path `/as2mdn` that is able to receive asynchronous AS2 MDNs
         * If your scenario only uses synchronous MDNs you don't need that servlet
-        
+  
