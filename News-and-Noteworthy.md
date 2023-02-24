@@ -1,7 +1,11 @@
+* v5.1.0 - 2023-02-24
+    * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
+    * Using Eclipse Angus 2.0.x
+    * Using Spring Boot 3.x
 * v5.0.0 - 2023-02-19
     * Using Java 11 as the baseline
     * Updated to ph-commons 11
-    * Using **Servlet API 4.0.1** as the baseline: **JakartaEE 8, Java 11+, Apache Tomcat v9.x, Jetty 10.0.x**
+    * Using **Servlet API 4.0.1** as the baseline: **JakartaEE 8, Java 11+, Apache Tomcat v9.x, Jetty 10.x**
     * Using Jakarta Mail 2.0.1 (because Bouncycastle is not yet available for Eclipse Angus)
     * Using Jakarta Activation 2.0.1
     * Fixed an error that did not print the transferred bytes correctly (`AS2 Message transferred X bytes in Y seconds at Z KBps`)
