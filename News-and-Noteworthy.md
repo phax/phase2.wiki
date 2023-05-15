@@ -1,7 +1,19 @@
+* v5.1.1 - work in progress
+    * Added new signing algorithm aliases:
+        * `sha2_224` - SHA224 alias
+        * `sha2_256` - SHA256 alias
+        * `sha2_384` - SHA384 alias
+        * `sha2_512` - SHA512 alias
 * v5.1.0 - 2023-02-24
     * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
     * Using Eclipse Angus 2.0.x
     * Using Spring Boot 3.x
+* v5.0.1 - 2023-05-15
+    * Added new signing algorithm aliases:
+        * `sha2_224` - SHA224 alias
+        * `sha2_256` - SHA256 alias
+        * `sha2_384` - SHA384 alias
+        * `sha2_512` - SHA512 alias
 * v5.0.0 - 2023-02-19
     * Using Java 11 as the baseline
     * Updated to ph-commons 11
