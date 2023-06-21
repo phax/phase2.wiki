@@ -4,11 +4,15 @@
         * `sha2_256` - SHA256 alias
         * `sha2_384` - SHA384 alias
         * `sha2_512` - SHA512 alias
+    * Improved error handling in case of chunked encoding processing
 * v5.1.0 - 2023-02-24
     * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
     * Using Eclipse Angus 2.0.x
     * Using Spring Boot 3.x
-* v5.0.1 - 2023-05-15
+* v5.0.2 - 2023-06-21 [backport]
+    * Updated to Spring Boot 2.7.12 for the demo application
+    * Improved error handling in case of chunked encoding processing
+* v5.0.1 - 2023-05-15 [backport]
     * Added new signing algorithm aliases:
         * `sha2_224` - SHA224 alias
         * `sha2_256` - SHA256 alias
