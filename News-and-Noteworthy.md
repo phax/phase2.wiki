@@ -5,10 +5,14 @@
         * `sha2_384` - SHA384 alias
         * `sha2_512` - SHA512 alias
     * Improved error handling in case of chunked encoding processing
+    * Finally fixed the issue with chunked Transfer-Encoding in Servlet based environments 
+    * Avoid error in MDN signing when receiver certificate is expired
 * v5.1.0 - 2023-02-24
     * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
     * Using Eclipse Angus 2.0.x
     * Using Spring Boot 3.x
+* v5.0.4 - 2023-06-22 [backport]
+    * Avoid error in MDN signing when receiver certificate is expired
 * v5.0.3 - 2023-06-22 [backport]
     * Finally fixed the issue with chunked Transfer-Encoding in Servlet based environments 
 * v5.0.2 - 2023-06-21 [backport]
