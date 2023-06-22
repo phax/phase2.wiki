@@ -9,6 +9,8 @@
     * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
     * Using Eclipse Angus 2.0.x
     * Using Spring Boot 3.x
+* v5.0.3 - 2023-06-22 [backport]
+    * Finally fixed the issue with chunked Transfer-Encoding in Servlet based environments 
 * v5.0.2 - 2023-06-21 [backport]
     * Updated to Spring Boot 2.7.12 for the demo application
     * Improved error handling in case of chunked encoding processing
