@@ -1,4 +1,5 @@
-* v5.1.1 - work in progress
+* v5.1.1 - 2023-08-01
+    * Updated to ph-commons 11.1
     * Added new signing algorithm aliases:
         * `sha2_224` - SHA224 alias
         * `sha2_256` - SHA256 alias
