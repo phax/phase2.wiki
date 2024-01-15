@@ -1,5 +1,6 @@
 * v5.1.1 - 2023-08-01
     * Updated to ph-commons 11.1
+    * Updated to BouncyCastle v1.77
     * Added new signing algorithm aliases:
         * `sha2_224` - SHA224 alias
         * `sha2_256` - SHA256 alias
@@ -12,6 +13,8 @@
     * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
     * Using Eclipse Angus 2.0.x
     * Using Spring Boot 3.x
+* v5.0.5 - 2024-01-15 [backport]
+    * Updated to BouncyCastle v1.77
 * v5.0.4 - 2023-06-22 [backport]
     * Avoid error in MDN signing when receiver certificate is expired
 * v5.0.3 - 2023-06-22 [backport]
