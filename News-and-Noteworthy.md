@@ -1,3 +1,5 @@
+* v5.1.2 - work in progress
+    * Updated to BouncyCastle v1.77
 * v5.1.1 - 2023-08-01
     * Updated to ph-commons 11.1
     * Updated to BouncyCastle v1.77
