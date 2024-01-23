@@ -1,5 +1,6 @@
-* v5.1.2 - work in progress
+* v5.1.2 - 2024-01-23
     * Updated to BouncyCastle v1.77
+    * Fixed the private key selection if multiple entries with the same alias exist. See [issue #106](https://github.com/phax/as2-lib/issues/106). Thanks @AlexandruCiobanu
 * v5.1.1 - 2023-08-01
     * Updated to ph-commons 11.1
     * Updated to BouncyCastle v1.77
