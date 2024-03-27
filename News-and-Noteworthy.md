@@ -1,3 +1,6 @@
+* v5.1.3 - work in progress
+    * Updated to ph-commons 11.1.5
+    * Created Java 21 compatibility
 * v5.1.2 - 2024-01-23
     * Updated to BouncyCastle v1.77
     * Fixed the private key selection if multiple entries with the same alias exist. See [issue #106](https://github.com/phax/as2-lib/issues/106). Thanks @AlexandruCiobanu
