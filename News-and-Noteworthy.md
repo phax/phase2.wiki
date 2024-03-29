@@ -1,4 +1,4 @@
-* v5.1.3 - work in progress
+* v5.1.3 - 2024-03-29
     * Updated to ph-commons 11.1.5
     * Created Java 21 compatibility
 * v5.1.2 - 2024-01-23
