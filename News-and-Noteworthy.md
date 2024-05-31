@@ -19,6 +19,8 @@
     * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
     * Using Eclipse Angus 2.0.x
     * Using Spring Boot 3.x
+* v5.0.6 - 2024-05-31 [backport]
+    * Updated to BouncyCastle v1.78
 * v5.0.5 - 2024-01-15 [backport]
     * Updated to BouncyCastle v1.77
 * v5.0.4 - 2023-06-22 [backport]
