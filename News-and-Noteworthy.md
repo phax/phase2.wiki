@@ -1,5 +1,6 @@
 * v5.1.4 - work in progress
     * Fixed potential issues with temp files (see CWE-377)
+    * Updated to ph-commons 11.1.9
 * v5.1.3 - 2024-03-29
     * Updated to ph-commons 11.1.5
     * Created Java 21 compatibility
