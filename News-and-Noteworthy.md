@@ -1,6 +1,8 @@
-* v5.1.4 - work in progress
+* v5.1.4 - 2025-01-21
+    * Updated to BouncyCastle 1.80
+    * Updated to Apache HttpClient 5.4
+    * Updated to ph-commons 11.1.12
     * Fixed potential issues with temp files (see CWE-377)
-    * Updated to ph-commons 11.1.9
 * v5.1.3 - 2024-03-29
     * Updated to ph-commons 11.1.5
     * Created Java 21 compatibility
