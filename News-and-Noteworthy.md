@@ -1,3 +1,5 @@
+* v5.1.5 - 2025-04-25
+    * Updated to Apache HttpClient 5.4.4 to fix CVE-2025-27820
 * v5.1.4 - 2025-01-21
     * Updated to BouncyCastle 1.80
     * Updated to Apache HttpClient 5.4
