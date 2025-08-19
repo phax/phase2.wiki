@@ -1,3 +1,6 @@
+* v5.1.6 - 2025-08-19
+    * Updated to BouncyCastle v1.81
+    * Fixed an error in certificate selection for async MDN processing
 * v5.1.5 - 2025-04-25
     * Updated to Apache HttpClient 5.4.4 to fix CVE-2025-27820
 * v5.1.4 - 2025-01-21
@@ -26,6 +29,9 @@
     * Using **Servlet API 5.0.0** as the baseline: **JakartaEE 9, Java 11+, Apache Tomcat v10.0.x, Jetty 10.x**
     * Using Eclipse Angus 2.0.x
     * Using Spring Boot 3.x
+* v5.0.8 - 2025-08-19 [backport]
+    * Updated to BouncyCastle v1.81
+    * Fixed an error in certificate selection for async MDN processing
 * v5.0.7 - 2025-05-06 [backport]
     * Updated to BouncyCastle v1.80
     * Updated to Apache HttpClient v5.4.4 to fix CVE-2025-27820
