@@ -1,5 +1,6 @@
 v5.1.6 - 2025-08-19
 * Updated to BouncyCastle v1.81
+* Updated to Apache HttpClient 5.5
 * Fixed an error in certificate selection for async MDN processing
 
 v5.1.5 - 2025-04-25
