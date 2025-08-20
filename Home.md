@@ -1,6 +1,6 @@
 Welcome to the as2-lib wiki!
 
-Latest version of as2-lib: **v5.1.6** from 2025-08-19
+Latest version of as2-lib: **v5.1.7** from 2025-08-20
 
 Read the [[News and Noteworthy aka Change Log|News and Noteworthy]].
 

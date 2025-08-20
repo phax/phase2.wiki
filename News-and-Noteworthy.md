@@ -1,3 +1,6 @@
+v5.1.7 - 2025-08-20
+* Fixed an unintentional overwriting of the outgoing HTTP dumper factory. See [issue #161](https://github.com/phax/as2-lib/issues/161). Thanks @ihudedi
+
 v5.1.6 - 2025-08-19
 * Updated to BouncyCastle v1.81
 * Updated to Apache HttpClient 5.5
