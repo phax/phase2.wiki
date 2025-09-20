@@ -1,3 +1,16 @@
+v6.0.0 - work in progress
+* Renamed from "as2-lib" to "phase2"
+* Maven coordinates changed from `com.helger.as2:*` to `com.helger.phase2:*`
+* Requires Java 17 as the minimum version
+* Updated to ph-commons 12.0.0
+* Renamed packages
+    * Renamed `com.helger.as2lib.*` to `com.helger.phase2.*`
+    * Renamed `com.helger.as2servlet.*` to `com.helger.phase2.servlet.*`
+* Renamed classes
+    * Renamed `CAS2Info` to `CPhase2Info`
+    * Renamed `CAS2Version` to `CPhase2Version`
+    * Renamed `MainOpenAS2Server` to `MainPhase2Server`
+
 v5.1.7 - 2025-08-20
 * Fixed an unintentional overwriting of the outgoing HTTP dumper factory. See [issue #161](https://github.com/phax/as2-lib/issues/161). Thanks @ihudedi
 

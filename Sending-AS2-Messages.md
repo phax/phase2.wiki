@@ -6,7 +6,7 @@ The idea is that the connection details may be used for multiple transactions an
 
 The AS2 sending response is delivered in an object of class `AS2ClientResponse`. These information are not stored or the like by default.
 
-See class [`MainSendToMendelsonTestServer`](https://github.com/phax/as2-lib/blob/master/as2-lib/src/test/java/com/helger/as2lib/supplementary/main/MainSendToMendelsonTestServer.java) as working example code on how to send to the Mendelson test server.
+See class [`MainSendToMendelsonTestServer`](https://github.com/phax/phase2/blob/master/phase2-lib/src/test/java/com/helger/phase2/supplementary/main/MainSendToMendelsonTestServer.java) as working example code on how to send to the Mendelson test server.
 The code is excessively verbose to highlight the different options that you can use.
 
-Please note: the Mendelson Test server does not support all signing and cryptographic algorithms supported by as2-lib.
+Please note: the Mendelson Test server does not support all signing and cryptographic algorithms supported by phase2.

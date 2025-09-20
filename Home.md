@@ -1,6 +1,6 @@
-Welcome to the as2-lib wiki!
+Welcome to the phase2 wiki!
 
-Latest version of as2-lib: **v5.1.7** from 2025-08-20
+Latest version of phase2: **v6.0.0** from 2025-09-XX
 
 Read the [[News and Noteworthy aka Change Log|News and Noteworthy]].
 
@@ -11,12 +11,12 @@ To use the binary artefacts see [[Using]] page.
 Everything related to [[Running]] (executing) the solutions can be found on that page.
 
 The different submodules are described separately
-* [[as2-lib|Submodule as2‐lib]] - including the AS2 client
-* [[as2-partnership-mongodb|Submodule as2‐partnership‐mongodb]]
-* [[as2-servlet|Submodule as2‐servlet]]
-* [[as2-server|Submodule as2‐server]]
-* [[as2-demo-webapp|Submodule as2‐demo-webapp]]
-* [[as2-demo-spring-boot|Submodule as2‐demo-spring-boot]]
+* [[phase2-lib|Submodule phase2‐lib]] - including the AS2 client
+* [[phase2-partnership-mongodb|Submodule phase2‐partnership‐mongodb]]
+* [[phase2-servlet|Submodule phase2‐servlet]]
+* [[phase2-server|Submodule phase2‐server]]
+* [[phase2-demo-webapp|Submodule phase2‐demo-webapp]]
+* [[phase2-demo-spring-boot|Submodule phase2‐demo-spring-boot]]
 
 The description of the [[Configuration file]] is separate.
 
@@ -31,4 +31,3 @@ This project is used in the following **archived** projects that were used to ex
 * **[as2-peppol-server](https://github.com/phax/as2-peppol)** - a stand alone Servlet based server to receive [Peppol](http://www.peppol.eu) AS2 messages.
 
 Peppol switched protocol to AS4 that's why it was discontinued.
-  

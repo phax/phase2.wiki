@@ -5,7 +5,7 @@ A special XML configuration file must be used to configure the AS2 handling. It 
 * a reference to a partnership factory (storing the exchange combinations) (in element `partnerships`)
 * a list of modules that are executed when a message is received (in elements `module`)
   
-**Note:** Alternatively you can also use a code based configuration. See e.g. https://github.com/phax/as2-lib/blob/master/as2-servlet/src/test/java/com/helger/as2servlet/example/AS2ReceiveXServletHandlerCodeConfig.java for an example.
+**Note:** Alternatively you can also use a code based configuration. See e.g. https://github.com/phax/phase2/blob/master/phase2-servlet/src/test/java/com/helger/phase2/servlet/example/AS2ReceiveXServletHandlerCodeConfig.java for an example.
 
 See page [[Architecture]] for the description of the different modules.
 
@@ -17,32 +17,32 @@ Complete example configuration file:
 <?xml version="1.0" encoding="utf-8"?>
 <openas2>
   <!-- [required] The keystore to be used (since v4) -->
-  <certificates classname="com.helger.as2lib.cert.CertificateFactory"
+  <certificates classname="com.helger.phase2.cert.CertificateFactory"
                 type="pkcs12" 
                 filename="%home%/server-certs.p12"
                 password="mypassword" />
 
   <!-- [required] The keystore to be used (prior to v4) -->
   <!--
-  <certificates classname="com.helger.as2lib.cert.PKCS12CertificateFactory" 
+  <certificates classname="com.helger.phase2.cert.PKCS12CertificateFactory" 
                 filename="%home%/server-certs.p12"
                 password="mypassword" />
   -->                
                 
   <!-- [required] The pro-forma partnership factory -->                  
-  <partnerships classname="com.helger.as2servlet.util.AS2ServletPartnershipFactory"
+  <partnerships classname="com.helger.phase2.servlet.util.AS2ServletPartnershipFactory"
                 filename="%home%/server-partnerships.xml"
                 disablebackup="true" />
  
   <!-- [required] the processing queue -->
-  <processor classname="com.helger.as2lib.processor.DefaultMessageProcessor"
+  <processor classname="com.helger.phase2.processor.DefaultMessageProcessor"
              pendingMDN="%home%/pendingMDN"
              pendingMDNinfo="%home%/pendinginfoMDN">
 
     <!-- [optional] Store sent MDNs to a file
       Note: "charset" attribute was added in v4.1.0 
     -->
-    <module classname="com.helger.as2lib.processor.storage.MDNFileModule"
+    <module classname="com.helger.phase2.processor.storage.MDNFileModule"
             filename="%home%/mdn/$date.uuuu$/$date.MM$/$mdn.msg.sender.as2_id$-$mdn.msg.receiver.as2_id$-$mdn.msg.headers.message-id$"      
             protocol="as2"
             tempdir="%home%/temp"
@@ -51,7 +51,7 @@ Complete example configuration file:
     <!-- [optional] Store received messages and headers to a file 
       Note: "charset" attribute was added in v4.1.0 
     -->
-    <module classname="com.helger.as2lib.processor.storage.MessageFileModule"
+    <module classname="com.helger.phase2.processor.storage.MessageFileModule"
             filename="%home%/inbox/$date.uuuu$/$date.MM$/$msg.sender.as2_id$-$msg.receiver.as2_id$-$msg.headers.message-id$"
             header="%home%/inbox/msgheaders/$date.uuuu$/$date.MM$/$msg.sender.as2_id$-$msg.receiver.as2_id$-$msg.headers.message-id$"    
             protocol="as2"
@@ -64,7 +64,7 @@ Complete example configuration file:
          Note: the 'errordir' attribute allows parameters since v3.0.4 only!
          Note: the 'errorstorebody' attribute was added with v3.0.4! 
     -->
-    <module classname="com.helger.as2servlet.util.AS2ServletReceiverModule"      
+    <module classname="com.helger.phase2.servlet.util.AS2ServletReceiverModule"      
             port="10080"
             errordir="%home%/inbox/error/$date.uuuu$/$date.MM$"
             errorformat="$msg.sender.as2_id$, $msg.receiver.as2_id$, $msg.headers.message-id$"

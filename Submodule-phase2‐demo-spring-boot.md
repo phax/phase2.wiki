@@ -1,4 +1,4 @@
-This is a stub project that just shows how integration of as2-lib with Spring Boot could work. It doesn't do anything real.
+This is a stub project that just shows how integration of phase2 with Spring Boot could work. It doesn't do anything real.
 
 Run the project with Maven:
 ```shell
@@ -13,7 +13,7 @@ If everything went smooth, the application is reachable locally at `http://local
     * By implementing the `ServletContextListener` interface it allows for a clean shutdown via the method `contextDestroyed`. It is suggested you take this over in your application
 * The main AS2 logic happens in class `ServletConfig`
     * The constant `AS2ServletXMLSession` contains the AS2 configuration to be used
-        * The content of this session is read from the file [`config/config.xml`](https://github.com/phax/as2-lib/blob/master/as2-demo-spring-boot/config/config.xml)
+        * The content of this session is read from the file [`config/config.xml`](https://github.com/phax/phase2/blob/master/phase2-demo-spring-boot/config/config.xml)
         * This [[configuration file]] contains the certificate references, the partnership references and the processors to be used. See the sub page for details
         * This session is initialized once globally. If your AS2 settings are more dynamic, you need to adopt your approach
         * The AS2 session is NOT to be confused with an HTTP session - it's something completely different
