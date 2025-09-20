@@ -10,6 +10,7 @@ v6.0.0 - work in progress
     * Renamed `CAS2Info` to `CPhase2Info`
     * Renamed `CAS2Version` to `CPhase2Version`
     * Renamed `MainOpenAS2Server` to `MainPhase2Server`
+* Fixed the left over of temporary files during decompression. See [#149](https://github.com/phax/as2-lib/issues/149). Thanks @krisztina-zsihovszki
 
 v5.1.7 - 2025-08-20
 * Fixed an unintentional overwriting of the outgoing HTTP dumper factory. See [issue #161](https://github.com/phax/as2-lib/issues/161). Thanks @ihudedi
