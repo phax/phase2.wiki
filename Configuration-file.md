@@ -15,7 +15,7 @@ Complete example configuration file:
  
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<openas2>
+<phase2>
   <!-- [required] The keystore to be used (since v4) -->
   <certificates classname="com.helger.phase2.cert.CertificateFactory"
                 type="pkcs12" 
@@ -75,7 +75,7 @@ Complete example configuration file:
          See the phax/as2-peppol-servlet project on how to handle e.g. SBDH documents 
     -->                      
   </processor>
-</openas2>
+</phase2>
 ```
 
 All the elements between `$...$` is replaced with actual message content.
