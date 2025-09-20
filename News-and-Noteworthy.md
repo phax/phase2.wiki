@@ -1,4 +1,4 @@
-v6.0.0 - work in progress
+v6.0.0 - 2025-09-20
 * Renamed from "as2-lib" to "phase2"
 * Maven coordinates changed from `com.helger.as2:*` to `com.helger.phase2:*`
 * Requires Java 17 as the minimum version
@@ -6,6 +6,8 @@ v6.0.0 - work in progress
 * Renamed packages
     * Renamed `com.helger.as2lib.*` to `com.helger.phase2.*`
     * Renamed `com.helger.as2servlet.*` to `com.helger.phase2.servlet.*`
+    * Renamed `com.helger.as2.webapp.*` to `com.helger.phase2.webapp.*`
+    * Renamed `com.helger.as2.*` to `com.helger.phase2.server.*`
 * Renamed classes
     * Renamed `CAS2Info` to `CPhase2Info`
     * Renamed `CAS2Version` to `CPhase2Version`
