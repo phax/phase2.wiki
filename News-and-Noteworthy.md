@@ -1,4 +1,4 @@
-v6.0.0 - 2025-09-20
+v6.0.0 - 2025-09-22
 * Renamed from "as2-lib" to "phase2"
 * Maven coordinates changed from `com.helger.as2:*` to `com.helger.phase2:*`
 * Requires Java 17 as the minimum version
