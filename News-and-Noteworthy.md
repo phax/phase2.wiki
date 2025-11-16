@@ -1,3 +1,7 @@
+v6.1.0 - 2025-11-16
+* Updated to ph-commons 12.1.0
+* Using JSpecify annotations
+
 v6.0.0 - 2025-09-22
 * Renamed from "as2-lib" to "phase2"
 * Maven coordinates changed from `com.helger.as2:*` to `com.helger.phase2:*`
