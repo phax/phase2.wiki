@@ -1,3 +1,6 @@
+v6.1.1 - work in progress
+* Updated to ph-commons 12.1.1
+
 v6.1.0 - 2025-11-16
 * Updated to ph-commons 12.1.0
 * Using JSpecify annotations
@@ -63,31 +66,31 @@ v5.1.0 - 2023-02-24
 * Using Eclipse Angus 2.0.x
 * Using Spring Boot 3.x
 
-v5.0.8 - 2025-08-19 [backport]
+v5.0.8 - 2025-08-19 (backport)
 * Updated to BouncyCastle v1.81
 * Fixed an error in certificate selection for async MDN processing
 
-v5.0.7 - 2025-05-06 [backport]
+v5.0.7 - 2025-05-06 (backport)
 * Updated to BouncyCastle v1.80
 * Updated to Apache HttpClient v5.4.4 to fix CVE-2025-27820
 
-v5.0.6 - 2024-05-31 [backport]
+v5.0.6 - 2024-05-31 (backport)
 * Updated to BouncyCastle v1.78
 
-v5.0.5 - 2024-01-15 [backport]
+v5.0.5 - 2024-01-15 (backport)
 * Updated to BouncyCastle v1.77
 
-v5.0.4 - 2023-06-22 [backport]
+v5.0.4 - 2023-06-22 (backport)
 * Avoid error in MDN signing when receiver certificate is expired
 
-v5.0.3 - 2023-06-22 [backport]
+v5.0.3 - 2023-06-22 (backport)
 * Finally fixed the issue with chunked Transfer-Encoding in Servlet based environments 
 
-v5.0.2 - 2023-06-21 [backport]
+v5.0.2 - 2023-06-21 (backport)
 * Updated to Spring Boot 2.7.12 for the demo application
 * Improved error handling in case of chunked encoding processing
 
-v5.0.1 - 2023-05-15 [backport]
+v5.0.1 - 2023-05-15 (backport)
 * Added new signing algorithm aliases:
     * `sha2_224` - SHA224 alias
     * `sha2_256` - SHA256 alias
@@ -401,14 +404,14 @@ v2.2.0 - 2015-09-27
 * added system properties (see below) for configuration and debugging purposes
 * added new resender modules: `ImmediateResenderModule` and `InMemoryResenderModule`
 * added the following new partnership attributes:
-    * `content_transfer_encoding_receive` [receiver side] to define a fixed `Content-Transfer-Encoding` for receiving, even if none is specified.
-    * `force_decrypt` [receiver side] to force decryption of incoming messages even if the `Content-Type` header claims the message is not encrypted (as a work-around for non spec-compliant senders)
-    * `disable_decrypt` [receiver side] to disable decryption of incoming messages even if the `Content-Type` header claims the message is encrypted (as a work-around for non spec-compliant senders)
-    * `force_verify` [receiver side] to force signature validation of incoming messages even if the `Content-Type` header claims the message is not signed (as a work-around for non spec-compliant senders)
-    * `disable_verify` [receiver side] to disable signature verification of incoming messages even if the `Content-Type` header claims the message is signed (as a work-around for non spec-compliant senders)
-    * `verify_use_cert_in_body_part` [receiver side] to define whether a certificate passed in the signed MIME body part shall be used to verify the signature (when `true`) or whether to always use the certificate provided in the partnership (when `false`). If not set the value of the AS2 session is used.
-    * `disable_decompress` [receiver side] to disable decompression of incoming messages even if the `Content-Type` header claims the message is compressed (as a work-around for non spec-compliant senders)
-    * `sign_include_cert_in_body_part` [sender side] to determine whether the certificate used for signing should be included in the signed content part (when `true`) or not (when `false`). The default value is `true`.
+    * `content_transfer_encoding_receive` (receiver side) to define a fixed `Content-Transfer-Encoding` for receiving, even if none is specified.
+    * `force_decrypt` (receiver side) to force decryption of incoming messages even if the `Content-Type` header claims the message is not encrypted (as a work-around for non spec-compliant senders)
+    * `disable_decrypt` (receiver side) to disable decryption of incoming messages even if the `Content-Type` header claims the message is encrypted (as a work-around for non spec-compliant senders)
+    * `force_verify` (receiver side) to force signature validation of incoming messages even if the `Content-Type` header claims the message is not signed (as a work-around for non spec-compliant senders)
+    * `disable_verify` (receiver side) to disable signature verification of incoming messages even if the `Content-Type` header claims the message is signed (as a work-around for non spec-compliant senders)
+    * `verify_use_cert_in_body_part` (receiver side) to define whether a certificate passed in the signed MIME body part shall be used to verify the signature (when `true`) or whether to always use the certificate provided in the partnership (when `false`). If not set the value of the AS2 session is used.
+    * `disable_decompress` (receiver side) to disable decompression of incoming messages even if the `Content-Type` header claims the message is compressed (as a work-around for non spec-compliant senders)
+    * `sign_include_cert_in_body_part` (sender side) to determine whether the certificate used for signing should be included in the signed content part (when `true`) or not (when `false`). The default value is `true`.
     * Added the sub-project `as2-partnership-mongodb` - thanks to @jochenberger for contributing it
 
 v2.1.0 - 2015-08-20
