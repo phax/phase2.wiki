@@ -1,5 +1,6 @@
-v6.1.1 - work in progress
+v6.1.1 - 2026-02-03
 * Updated to ph-commons 12.1.1
+* Improved the MIC calculation in special cases, fixing [#140](https://github.com/phax/phase2/issues/140) via [PR #163](https://github.com/phax/phase2/pull/163) - thx @alvarolivie 
 
 v6.1.0 - 2025-11-16
 * Updated to ph-commons 12.1.0
