@@ -1,3 +1,6 @@
+v6.1.2 - 2026-03-31
+* Fixed NPE in `AS2Helper.createSyncMDN` when IncomingMIC is null. See [#167](https://github.com/phax/phase2/pull/167) - thx @yanis-0
+
 v6.1.1 - 2026-02-03
 * Updated to ph-commons 12.1.1
 * Improved the MIC calculation in special cases, fixing [#140](https://github.com/phax/phase2/issues/140) via [PR #163](https://github.com/phax/phase2/pull/163) - thx @alvarolivie 
