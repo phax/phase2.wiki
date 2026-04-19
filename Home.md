@@ -1,6 +1,6 @@
 Welcome to the phase2 wiki!
 
-Latest version of phase2: **v6.1.1** from 2026-02-03
+Latest version of phase2: **v6.1.3** from 2026-04-19
 
 Read the [[News and Noteworthy aka Change Log|News and Noteworthy]].
 

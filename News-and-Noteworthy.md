@@ -1,3 +1,9 @@
+v6.1.3 - 2026-04-19
+* Updated to BouncyCastle 1.84 (fixing CVE-2026-5588, CVE-2025-14813 and CVE-2026-5598)
+* Updated to ph-commons 12.2.0
+* Updated to Log4j 2.25.4
+* Updated to MongoDB Java client 5.6.5
+
 v6.1.2 - 2026-03-31
 * Fixed NPE in `AS2Helper.createSyncMDN` when IncomingMIC is null. See [#167](https://github.com/phax/phase2/pull/167) - thx @yanis-0
 
