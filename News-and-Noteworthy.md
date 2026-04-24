@@ -1,3 +1,6 @@
+v6.1.4 - work in progress
+* Removed OSGI bundling
+
 v6.1.3 - 2026-04-19
 * Updated to BouncyCastle 1.84 (fixing CVE-2026-5588, CVE-2025-14813 and CVE-2026-5598)
 * Updated to ph-commons 12.2.0
