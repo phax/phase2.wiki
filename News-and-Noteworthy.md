@@ -43,6 +43,11 @@ v6.0.0 - 2025-09-22
     * Renamed `AS2Helper.createMDN` to `createSyncMDN`
 * Fixed the left over of temporary files during decompression. See [#149](https://github.com/phax/as2-lib/issues/149). Thanks @krisztina-zsihovszki
 
+v5.1.8 - 2026-07-17 [backport]
+* Updated to BouncyCastle 5.18
+* Updated to Apache HttpCore 5.4.3
+* Updated to Apache HttpClient 5.6.2
+
 v5.1.7 - 2025-08-20
 * Fixed an unintentional overwriting of the outgoing HTTP dumper factory. See [issue #161](https://github.com/phax/as2-lib/issues/161). Thanks @ihudedi
 
