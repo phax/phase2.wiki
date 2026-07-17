@@ -1,3 +1,6 @@
+v6.2.1 - 2026-07-17
+* Updated to BouncyCastle 1.85 fixing a myriad of CVEs
+
 v6.2.0 - 2026-05-01
 * Removed OSGI bundling
 * Added new class `TempSharedFileBackedStream` in `com.helger.phase2.util.http` — a proper `Closeable` holder around a `SharedFileInputStream` on a temporary file. Use with try-with-resources for deterministic cleanup. Callers obtain stream views via `openStream()` that they may freely close without affecting the underlying file.
