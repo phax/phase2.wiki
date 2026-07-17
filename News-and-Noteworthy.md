@@ -44,7 +44,7 @@ v6.0.0 - 2025-09-22
 * Fixed the left over of temporary files during decompression. See [#149](https://github.com/phax/as2-lib/issues/149). Thanks @krisztina-zsihovszki
 
 v5.1.8 - 2026-07-17 [backport]
-* Updated to BouncyCastle 5.18
+* Updated to BouncyCastle 1.85
 * Updated to Apache HttpCore 5.4.3
 * Updated to Apache HttpClient 5.6.2
 
