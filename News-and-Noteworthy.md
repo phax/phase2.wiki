@@ -1,3 +1,6 @@
+v6.2.2 - work in progress
+* Requires at least ph-web 11.4.3
+
 v6.2.1 - 2026-07-17
 * Updated to BouncyCastle 1.85 fixing a myriad of CVEs
 
