@@ -1,7 +1,9 @@
-v6.2.2 - work in progress
+v6.2.2 - 2026-10-09
 * Requires at least ph-commons 12.5.0
 * Requires at least ph-web 11.4.3
 * The modules `phase2-demo-webapp` and `phase2-demo-spring-boot` are no longer published to Maven Central
+* Fixed an issue where a synchronous or asynchronous MDN could be truncated and fail signature verification (`ASN1ParsingException`/`EOFException`) if the `Content-Length` header did not match the number of bytes delivered by the HTTP client (e.g. with `Content-Encoding`).
+  The header is now only validated (warning on mismatch) and no longer used as a copy limit.
 
 v6.2.1 - 2026-07-17
 * Updated to BouncyCastle 1.85 fixing a myriad of CVEs
@@ -47,6 +49,10 @@ v6.0.0 - 2025-09-22
     * Renamed `AS2ReceiverHandler.sendMDN` to `sendSyncMDN`
     * Renamed `AS2Helper.createMDN` to `createSyncMDN`
 * Fixed the left over of temporary files during decompression. See [#149](https://github.com/phax/as2-lib/issues/149). Thanks @krisztina-zsihovszki
+
+v5.1.9 - 2026-10-09 [backport]
+* Fixed an issue where a synchronous or asynchronous MDN could be truncated and fail signature verification (`ASN1ParsingException`/`EOFException`) if the `Content-Length` header did not match the number of bytes delivered by the HTTP client (e.g. with `Content-Encoding`).
+  The header is now only validated (warning on mismatch) and no longer used as a copy limit.
 
 v5.1.8 - 2026-07-17 [backport]
 * Updated to BouncyCastle 1.85
