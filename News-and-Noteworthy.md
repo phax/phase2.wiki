@@ -53,6 +53,7 @@ v6.0.0 - 2025-09-22
 v5.1.9 - 2026-10-09 [backport]
 * Fixed an issue where a synchronous or asynchronous MDN could be truncated and fail signature verification (`ASN1ParsingException`/`EOFException`) if the `Content-Length` header did not match the number of bytes delivered by the HTTP client (e.g. with `Content-Encoding`).
   The header is now only validated (warning on mismatch) and no longer used as a copy limit.
+* The modules `phase2-demo-webapp` and `phase2-demo-spring-boot` are no longer published to Maven Central
 
 v5.1.8 - 2026-07-17 [backport]
 * Updated to BouncyCastle 1.85
