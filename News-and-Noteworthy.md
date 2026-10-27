@@ -1,4 +1,4 @@
-v6.3.0 - work in progress
+v6.3.0 - 2026-10-27
 * Added support for the partnership attribute `additional_decrypt_x509_aliases` - a comma separated list of key aliases that are tried in order to decrypt a received message, if decryption with the receiver X509 alias fails (e.g. during a certificate rollover).
   See [#166](https://github.com/phax/phase2/issues/166) and [PR #171](https://github.com/phax/phase2/pull/171) - thx @JakeHuneau
 * Fixed the pending file handling for asynchronous MDNs, fixing [#57](https://github.com/phax/phase2/issues/57):
