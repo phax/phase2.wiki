@@ -9,6 +9,8 @@ A special XML configuration file must be used to configure the AS2 handling. It 
 
 See page [[Architecture]] for the description of the different modules.
 
+See page [[Partnership attributes]] for the sender/receiver IDs and attributes that can be configured per partnership.
+
 Within a configuration file, the macro `%home%` is replaced with the parent directory of the configuration file. This replacement happens only when a value starts with `%home%`.
 
 Complete example configuration file:

@@ -20,6 +20,8 @@ The different submodules are described separately
 
 The description of the [[Configuration file]] is separate.
 
+All supported [[Partnership attributes]] are listed on a separate page.
+
 See page [[Licensing]] for the licensing details.
 
 ---
