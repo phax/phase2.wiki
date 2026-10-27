@@ -46,6 +46,16 @@ The following MP modules are available, grouped by their use case:
 * `com.helger.phase2.webapp.module.ConfigurableAS2MDNServletReceiverModule` - example code showing how the `AS2MDNReceiverHandler` can easily be customized in `as2-demo-webapp`.
     * May trigger the same actions as `AS2MDNReceiverModule`
 
+### Pending files for asynchronous MDNs
+
+When a message requesting an asynchronous MDN is sent, the `AS2SenderModule` writes a "pending MDN info" file into the `pendingmdninfo` folder of the message processor. The file name is derived from the message ID. It contains two lines:
+1. the original MIC
+2. the name of the "pending file" - located in the `pendingmdn` folder of the message processor
+
+The pending file is a copy of the sent file and is only created by the directory polling modules (e.g. `AS2DirectoryPollingModule`). When sending with `AS2Client` no pending file is created.
+
+When the asynchronous MDN arrives, the `AS2MDNReceiverHandler` reads the pending MDN info file and compares the MIC. If the MIC matches, the pending MDN info file and the pending file (if it exists) are deleted. If it does not match, both files are kept.
+
 ### Send AS2 messages
 
 * `com.helger.phase2.processor.sender.AS2SenderModule` - the main module in `phase2-lib` for sending AS2 message. It also deals with the reception of synchronous MDN messages.

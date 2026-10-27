@@ -1,6 +1,10 @@
 v6.3.0 - work in progress
 * Added support for the partnership attribute `additional_decrypt_x509_aliases` - a comma separated list of key aliases that are tried in order to decrypt a received message, if decryption with the receiver X509 alias fails (e.g. during a certificate rollover).
   See [#166](https://github.com/phax/phase2/issues/166) and [PR #171](https://github.com/phax/phase2/pull/171) - thx @JakeHuneau
+* Fixed the pending file handling for asynchronous MDNs, fixing [#57](https://github.com/phax/phase2/issues/57):
+  * `AbstractDirectoryPollingModule` now copies the sent file to exactly the pending file name that is written into the pending MDN info file (in the `pendingmdn` folder of the message processor). Previously the undocumented partnership attribute `pending` was used as the folder, so the pending file could not be found and deleted when the asynchronous MDN arrived.
+  * `AS2MDNReceiverHandler` no longer logs an error if the pending file does not exist (e.g. when sending with `AS2Client`)
+* Added `AS2ClientSettings.setPendingMDNFolder` and `setPendingMDNInfoFolder` to configure the folders for asynchronous MDNs when sending with `AS2Client`
 
 v6.2.2 - 2026-10-09
 * Requires at least ph-commons 12.5.0
