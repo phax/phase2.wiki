@@ -1,8 +1,14 @@
+v6.3.1 - 2026-11-04
+* Added support for ECDSA signatures by adding the new `ECryptoAlgorithmSign` values `ECDSA_SHA_224`, `ECDSA_SHA_256`, `ECDSA_SHA_384` and `ECDSA_SHA_512` (IDs `ecdsa-sha-224` etc.).
+  They require an EC key and certificate.
+  See [#172](https://github.com/phax/phase2/issues/172)
+
 v6.3.0 - 2026-10-27
 * Added support for the partnership attribute `additional_decrypt_x509_aliases` - a comma separated list of key aliases that are tried in order to decrypt a received message, if decryption with the receiver X509 alias fails (e.g. during a certificate rollover).
   See [#166](https://github.com/phax/phase2/issues/166) and [PR #171](https://github.com/phax/phase2/pull/171) - thx @JakeHuneau
 * Fixed the pending file handling for asynchronous MDNs, fixing [#57](https://github.com/phax/phase2/issues/57):
-  * `AbstractDirectoryPollingModule` now copies the sent file to exactly the pending file name that is written into the pending MDN info file (in the `pendingmdn` folder of the message processor). Previously the undocumented partnership attribute `pending` was used as the folder, so the pending file could not be found and deleted when the asynchronous MDN arrived.
+  * `AbstractDirectoryPollingModule` now copies the sent file to exactly the pending file name that is written into the pending MDN info file (in the `pendingmdn` folder of the message processor).
+    Previously the undocumented partnership attribute `pending` was used as the folder, so the pending file could not be found and deleted when the asynchronous MDN arrived.
   * `AS2MDNReceiverHandler` no longer logs an error if the pending file does not exist (e.g. when sending with `AS2Client`)
 * Added `AS2ClientSettings.setPendingMDNFolder` and `setPendingMDNInfoFolder` to configure the folders for asynchronous MDNs when sending with `AS2Client`
 
@@ -18,8 +24,11 @@ v6.2.1 - 2026-07-17
 
 v6.2.0 - 2026-05-01
 * Removed OSGI bundling
-* Added new class `TempSharedFileBackedStream` in `com.helger.phase2.util.http` — a proper `Closeable` holder around a `SharedFileInputStream` on a temporary file. Use with try-with-resources for deterministic cleanup. Callers obtain stream views via `openStream()` that they may freely close without affecting the underlying file.
-* Deprecated class `TempSharedFileInputStream` for removal. Its `finalize()` method was removed (the deprecated finalization mechanism is no longer used as a safety net); `File.deleteOnExit()` is registered in its place for legacy callers.
+* Added new class `TempSharedFileBackedStream` in `com.helger.phase2.util.http` — a proper `Closeable` holder around a `SharedFileInputStream` on a temporary file.
+  Use with try-with-resources for deterministic cleanup.
+  Callers obtain stream views via `openStream()` that they may freely close without affecting the underlying file.
+* Deprecated class `TempSharedFileInputStream` for removal.
+  Its `finalize()` method was removed (the deprecated finalization mechanism is no longer used as a safety net); `File.deleteOnExit()` is registered in its place for legacy callers.
 * `IMessage` API change: renamed `getTempSharedFileInputStream()` / `setTempSharedFileInputStream()` to `getTempBackedStream()` / `setTempBackedStream()`, returning the new `TempSharedFileBackedStream`.
 
 v6.1.3 - 2026-04-19
@@ -29,7 +38,8 @@ v6.1.3 - 2026-04-19
 * Updated to MongoDB Java client 5.6.5
 
 v6.1.2 - 2026-03-31
-* Fixed NPE in `AS2Helper.createSyncMDN` when IncomingMIC is null. See [#167](https://github.com/phax/phase2/pull/167) - thx @yanis-0
+* Fixed NPE in `AS2Helper.createSyncMDN` when IncomingMIC is null.
+  See [#167](https://github.com/phax/phase2/pull/167) - thx @yanis-0
 
 v6.1.1 - 2026-02-03
 * Updated to ph-commons 12.1.1
@@ -56,7 +66,13 @@ v6.0.0 - 2025-09-22
 * Renamed methods
     * Renamed `AS2ReceiverHandler.sendMDN` to `sendSyncMDN`
     * Renamed `AS2Helper.createMDN` to `createSyncMDN`
-* Fixed the left over of temporary files during decompression. See [#149](https://github.com/phax/as2-lib/issues/149). Thanks @krisztina-zsihovszki
+* Fixed the left over of temporary files during decompression.
+  See [#149](https://github.com/phax/as2-lib/issues/149) - thanks @krisztina-zsihovszki
+
+v5.1.10 - 2026-11-04 [backport]
+* Added support for ECDSA signatures by adding the new `ECryptoAlgorithmSign` values `ECDSA_SHA_224`, `ECDSA_SHA_256`, `ECDSA_SHA_384` and `ECDSA_SHA_512` (IDs `ecdsa-sha-224` etc.).
+  They require an EC key and certificate.
+  See [#172](https://github.com/phax/phase2/issues/172)
 
 v5.1.9 - 2026-10-09 [backport]
 * Fixed an issue where a synchronous or asynchronous MDN could be truncated and fail signature verification (`ASN1ParsingException`/`EOFException`) if the `Content-Length` header did not match the number of bytes delivered by the HTTP client (e.g. with `Content-Encoding`).
@@ -69,7 +85,8 @@ v5.1.8 - 2026-07-17 [backport]
 * Updated to Apache HttpClient 5.6.2
 
 v5.1.7 - 2025-08-20
-* Fixed an unintentional overwriting of the outgoing HTTP dumper factory. See [issue #161](https://github.com/phax/as2-lib/issues/161). Thanks @ihudedi
+* Fixed an unintentional overwriting of the outgoing HTTP dumper factory.
+  See [issue #161](https://github.com/phax/as2-lib/issues/161) - thanks @ihudedi
 
 v5.1.6 - 2025-08-19
 * Updated to BouncyCastle v1.81
@@ -91,7 +108,8 @@ v5.1.3 - 2024-03-29
 
 v5.1.2 - 2024-01-23
 * Updated to BouncyCastle v1.77
-* Fixed the private key selection if multiple entries with the same alias exist. See [issue #106](https://github.com/phax/as2-lib/issues/106). Thanks @AlexandruCiobanu
+* Fixed the private key selection if multiple entries with the same alias exist.
+  See [issue #106](https://github.com/phax/as2-lib/issues/106) - thanks @AlexandruCiobanu
 
 v5.1.1 - 2023-08-01
 * Updated to ph-commons 11.1
@@ -162,23 +180,28 @@ v5.0.0 - 2023-02-19
 v4.11.0 - 2022-08-17
 * Updated to Apache Http Client v5.x for the underlying HTTP transport
 * Made the reading and writing of the async MDN info file more generic, so that it does not rely on the hard disc
-* Added new signing algorithm "RSA PKCS #1 v1.5 Signature with SHA-3". See [PR #138](https://github.com/phax/as2-lib/pull/138). Thanks @enif77
+* Added new signing algorithm "RSA PKCS #1 v1.5 Signature with SHA-3".
+  See [PR #138](https://github.com/phax/as2-lib/pull/138) - thanks @enif77
 * Changed the public methods to configure timeouts to use the new APIs
 * Updated the Mendelson Keys, so that the test application `MainSendToMendelsonTestServer` works again
 
 v4.10.1 - 2022-03-05
-* Added support for the partnership attribute `remove_cms_algorithm_protect_attr`. See [issue #137](https://github.com/phax/as2-lib/issues/137). Thanks @dang-osu
-* Improved some execution order in case of error. See [issue #135](https://github.com/phax/as2-lib/issues/135). Thanks @ihudedi
+* Added support for the partnership attribute `remove_cms_algorithm_protect_attr`.
+  See [issue #137](https://github.com/phax/as2-lib/issues/137) - thanks @dang-osu
+* Improved some execution order in case of error.
+  See [issue #135](https://github.com/phax/as2-lib/issues/135) - thanks @ihudedi
 
 v4.10.0 - 2022-01-04
 * Changed the type of "causes" in `AS2ProessorException` from `Throwable` to `AS2Exception`
-* Improved the Exception handling for `AS2DispositionException`. See [issue #130](https://github.com/phax/as2-lib/issues/130). Thanks @ihudedi
+* Improved the Exception handling for `AS2DispositionException`.
+  See [issue #130](https://github.com/phax/as2-lib/issues/130) - thanks @ihudedi
 * Removed the member "source file" from class `AS2Exception`
 * Using less setters for Exception members - bad style
 
 v4.9.2 - 2021-12-30
 * Updated to Log4J 2.17.1 to circumvent CVE-2021-44832
-* Avoid double wrapping of `AS2DispositionException`. See [issue #130](https://github.com/phax/as2-lib/issues/130). Thanks @ihudedi
+* Avoid double wrapping of `AS2DispositionException`.
+  See [issue #130](https://github.com/phax/as2-lib/issues/130) - thanks @ihudedi
 
 v4.9.1 - 2021-12-21
 * Updated to Log4J 2.17.0 to circumvent CVE-2021-45046 and CVE-2021-45105
@@ -187,18 +210,27 @@ v4.9.0 - 2021-12-13
 * Updated to Log4J 2.15.0 to circumvent CVE-2021-44228
 * Removed the usage of `Serializable` where not needed - it was never fully working and only adds complexity
 * Renamed interface `IAS2InputStreamProvider` to `IAS2HttpRequestDataProvider`
-* Fixed the processing of the incoming HTTP data when the Servlet was used. See [issue #131](https://github.com/phax/as2-lib/issues/131). Thanks @vansh-flexe and @kem-flexe
+* Fixed the processing of the incoming HTTP data when the Servlet was used.
+  See [issue #131](https://github.com/phax/as2-lib/issues/131) - thanks @vansh-flexe and @kem-flexe
 
 v4.8.0 - 2021-10-25
 * Deprecated class `ExceptionParameters` because it is not used
 * Simplified the `IAS2InputStreamProvider` interface in a backwards incompatible way
-* Changed the handling of incoming messages in the Servlet to handle large files. See [issue #123](https://github.com/phax/as2-lib/issues/123) - thanks [@ihudedi](https://github.com/ihudedi)
-* Fixed the handling of active modules in `as2-demo-spring-boot` and `as2-demo-webapp`. See [issue #129](https://github.com/phax/as2-lib/issues/129) - thanks [@GeeinHub](https://github.com/GeeinHub)
+* Changed the handling of incoming messages in the Servlet to handle large files.
+  See [issue #123](https://github.com/phax/as2-lib/issues/123) - thanks [@ihudedi](https://github.com/ihudedi)
+* Fixed the handling of active modules in `as2-demo-spring-boot` and `as2-demo-webapp`.
+  See [issue #129](https://github.com/phax/as2-lib/issues/129) - thanks [@GeeinHub](https://github.com/GeeinHub)
 * The parameters `errordir` and `sentdir` of `AbstractDirectoryPollingModule` can now also handle `date` and `msg` parameters
-* Added the parameter `stored_error_filename` to class `AbstractDirectoryPollingModule` to define the filename for storing in the error directory. It can handle `date` and `msg` parameters. The default behaviour is the source filename.
-* Added the parameter `stored_sent_filename` to class `AbstractDirectoryPollingModule` to define the filename for storing in the sent directory. It can handle `date` and `msg` parameters. The default behaviour is the source filename.
+* Added the parameter `stored_error_filename` to class `AbstractDirectoryPollingModule` to define the filename for storing in the error directory.
+  It can handle `date` and `msg` parameters.
+  The default behaviour is the source filename.
+* Added the parameter `stored_sent_filename` to class `AbstractDirectoryPollingModule` to define the filename for storing in the sent directory.
+  It can handle `date` and `msg` parameters.
+  The default behaviour is the source filename.
 * The parameter `errordir` of `DirectoryResenderModule` can now also handle `date` parameters
-* Added the parameter `stored_error_filename` to class `DirectoryResenderModule` to define the filename for storing in the error directory. It can handle `date` parameters. The default behaviour is the source filename.
+* Added the parameter `stored_error_filename` to class `DirectoryResenderModule` to define the filename for storing in the error directory.
+  It can handle `date` parameters.
+  The default behaviour is the source filename.
 
 v4.7.1 - 2021-03-30
 * Added new interface `IAS2OutgoingHttpCallback` that can be set in `AS2SenderModule` and `AsynchMDNSenderModule` to be invoked after HTTP calls
@@ -242,7 +274,8 @@ v4.5.2 - 2020-02-07
 
 v4.5.1 - 2020-02-07
 * Extended `CertificateFactory` API
-* Fixed a small RFC 4130 compliance bug. In the formatting of the "Disposition" response header, a blank was missing in case of an error
+* Fixed a small RFC 4130 compliance bug.
+  In the formatting of the "Disposition" response header, a blank was missing in case of an error
 * Extended other APIs of modules and processors
 
 v4.5.0 - 2019-12-19
@@ -316,10 +349,13 @@ v4.4.0 - 2019-06-13
 * Updated to new Mendelson test certificates (key3 and key4 - see http://mendelson-e-c.com/node/3211)
 * The `Content-Transfer-Encoding` value `base64` now works correctly (see [issue #71](https://github.com/phax/as2-lib/issues/71))
 * Added a custom `IMICMatchingHandler` interface to `AS2SenderModule` and `AS2MDNReceiverHandler` (see [issue #59](https://github.com/phax/as2-lib/issues/59))
-* Removed deprecated class `com.helger.as2lib.cert.PKCS12CertificateFactory`. Use `com.helger.as2lib.cert.CertificateFactory` instead - no functionality changes.
+* Removed deprecated class `com.helger.as2lib.cert.PKCS12CertificateFactory`.
+  Use `com.helger.as2lib.cert.CertificateFactory` instead - no functionality changes.
 * Removed some other deprecated methods as well.
 * Updated to ph-commons 9.3.4
-* Reworked the outgoing dumping API, so that it can be set per "AbstractHttpSenderModule" and must not be globally set. This is a backwards incompatible change. The existing system property is still accepted.
+* Reworked the outgoing dumping API, so that it can be set per "AbstractHttpSenderModule" and must not be globally set.
+  This is a backwards incompatible change.
+  The existing system property is still accepted.
 * The AS2 client can now dump specific outgoing requests more easily using the new API
 * The outgoing HTTP dumper does now have options to configure whether the comment, header and or payload should be dumped or not
 
@@ -343,7 +379,8 @@ v4.2.0 - 2018-11-21
 * Added workaround for bug in `HttpHeaderMap.addAllHeaders` (see [issue #48](https://github.com/phax/as2-lib/issues/48))
 * Using the correct signing algorithm for the MIC, according to the partnership definitions (see [issue #50](https://github.com/phax/as2-lib/issues/50))
 * Added new subproject `as2-demo-webapp` to provide a simple to use stub for a web application receiving AS2 messages (see [issue #36](https://github.com/phax/as2-lib/issues/36))
-* Loading of keystores now also works from classpath by default. Based on https://github.com/phax/as2-peppol-server/issues/2
+* Loading of keystores now also works from classpath by default.
+  Based on https://github.com/phax/as2-peppol-server/issues/2
 * Deprecated `AS2ClientRequest.setData (File)` in favour of `AS2ClientRequest.setData (File, Charset)` (see [issue #45](https://github.com/phax/as2-lib/issues/45))
 * `Content-Type` handling was improved all over the place to avoid exception in case of error (see [issue #33](https://github.com/phax/as2-lib/issues/33))
 * Added new class `HTTPIncomingDumperStreamBased`
@@ -352,7 +389,8 @@ v4.2.0 - 2018-11-21
 * Changed `IDynamicComponent` to have `attrs()` and not to be a `StringMap`
 * Added new encryption algorithms (AES with GCM padding)
 * Requires ph-web 9.0.5 or newer
-* Required ph-commons 9.1.8. to ensure case sensitive HTTP header names (see [ph-commons ä11](https://github.com/phax/ph-commons/issues/11))
+* Required ph-commons 9.1.8.
+  to ensure case sensitive HTTP header names (see [ph-commons ä11](https://github.com/phax/ph-commons/issues/11))
 * Storing the outgoing MIC as an attribute in the message (see [issue #74](https://github.com/phax/as2-lib/issues/74))
 
 v4.1.1 - 2018-07-27 - **please use only with ph-commons 9.1.4 or newer**
@@ -366,7 +404,8 @@ v4.1.0 - 2018-06-20
 * Fixed OSGI ServiceProvider configuration
 * Added support for new encryption algorithms (see [issue #38](https://github.com/phax/as2-lib/issues/38))
 * Added new system property `AS2.httpDumpDirectoryOutgoing` to easily dump outgoing transmissions
-* Renamed system property for dumping incoming HTTP transmissions from `AS2.httpDumpDirectory` to `AS2.httpDumpDirectoryIncoming` to avoid confusion. The old name can still be used but emits a warning.
+* Renamed system property for dumping incoming HTTP transmissions from `AS2.httpDumpDirectory` to `AS2.httpDumpDirectoryIncoming` to avoid confusion.
+  The old name can still be used but emits a warning.
 * Modules `MDNFileModule` and `MessageFileModule` now got a new attribute `charset` to define the charset to be used to dump the information. 
 * Requires ph-commons 9.1.2 
 

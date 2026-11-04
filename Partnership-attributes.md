@@ -115,6 +115,7 @@ Defined in `com.helger.phase2.crypto.ECryptoAlgorithmSign`:
 * RFC 5751 names: `md5`, `sha-1`, `sha-224`, `sha-256`, `sha-384`, `sha-512`
 * Alternative names: `sha2_224`, `sha2_256`, `sha2_384`, `sha2_512`
 * RSASSA-PSS: `rsassa-pss-sha-224`, `rsassa-pss-sha-256`, `rsassa-pss-sha-384`, `rsassa-pss-sha-512`, `rsassa-pss-sha3-224`, `rsassa-pss-sha3-256`, `rsassa-pss-sha3-384`, `rsassa-pss-sha3-512`
+* ECDSA (requires an EC key): `ecdsa-sha-224`, `ecdsa-sha-256`, `ecdsa-sha-384`, `ecdsa-sha-512`
 * Deprecated RFC 3851 names: `rsa-md5`, `rsa-sha1`, `sha1`, `sha256`, `sha384`, `sha512`
 
 #### Encryption algorithms
