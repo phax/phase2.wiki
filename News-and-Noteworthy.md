@@ -1,3 +1,9 @@
+v6.3.2 - 2026-11-14
+* Added the new artefact `com.helger.phase2:phase2-bom` as the BOM (Bill of Materials) for all phase2 artefacts. It should be used instead of `phase2-parent-pom` for importing.
+* Updated to BouncyCastle 1.87
+* Requires at least ph-commons 12.7.1
+* Requires at least ph-web 11.5.1
+
 v6.3.1 - 2026-11-04
 * Added support for ECDSA signatures by adding the new `ECryptoAlgorithmSign` values `ECDSA_SHA_224`, `ECDSA_SHA_256`, `ECDSA_SHA_384` and `ECDSA_SHA_512` (IDs `ecdsa-sha-224` etc.).
   They require an EC key and certificate.

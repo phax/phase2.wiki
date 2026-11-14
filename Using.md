@@ -47,7 +47,7 @@ For the standalone socket server, add the following to your `pom.xml`:
 
 ### Usage as Maven BOM
 
-Alternatively you can use the parent POM as a BOM to have all dependencies included "automagically". Please note, that this only works inside the `<dependencyManagement>` part of your `pom.xml`:
+Alternatively you can import the BOM (Bill of Materials) to manage the versions of all phase2 artefacts in one place. Please note, that this only works inside the `<dependencyManagement>` part of your `pom.xml`:
 
 ```xml
   <dependencyManagement>
@@ -55,7 +55,7 @@ Alternatively you can use the parent POM as a BOM to have all dependencies inclu
 ...
       <dependency>
         <groupId>com.helger.phase2</groupId>
-        <artifactId>phase2-parent-pom</artifactId>
+        <artifactId>phase2-bom</artifactId>
         <version>x.y.z</version>
         <type>pom</type>
         <scope>import</scope>
@@ -64,6 +64,17 @@ Alternatively you can use the parent POM as a BOM to have all dependencies inclu
     </dependencies>
   </dependencyManagement>
 ```
+
+Afterwards the phase2 dependencies can be declared without a version:
+
+```xml
+<dependency>
+  <groupId>com.helger.phase2</groupId>
+  <artifactId>phase2-lib</artifactId>
+</dependency>
+```
+
+* Note: `phase2-bom` is available since v6.3.2. Prior to v6.3.2 the `phase2-parent-pom` artefact had to be used as the BOM.
 
 * Note: prior to v6.0.0 the Maven groupId was `com.helger.as2`.
 * Note: prior to v4.6.0 the Maven groupId was `com.helger`.
