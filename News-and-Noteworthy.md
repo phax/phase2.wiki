@@ -1,3 +1,7 @@
+v6.3.3 - work in progress
+* `CPhase2Version` now reads the version via `BuildVersionInfo` from ph-commons
+* Requires at least ph-commons 12.9.2
+
 v6.3.2 - 2026-11-14
 * Added the new artefact `com.helger.phase2:phase2-bom` as the BOM (Bill of Materials) for all phase2 artefacts. It should be used instead of `phase2-parent-pom` for importing.
 * Updated to BouncyCastle 1.87
