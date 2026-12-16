@@ -95,7 +95,7 @@ The attributes of the components used in the example above:
 | `AS2ServletReceiverModule` | `errordir` | no | The directory to store messages that failed to be processed. Supports [parameters](#parameters). |
 | | `errorformat` | no | The file name of failed messages in `errordir`. Supports [parameters](#parameters). Default `$date.uuuuMMddhhmmss$`. |
 | | `errorstorebody` | no | Also store the message body of failed messages. Default `false`. |
-| | `quoteheadervalues` | no | Quote the HTTP header values of the HTTP response (e.g. a synchronous MDN). Default `false`. |
+| | `quoteheadervalues` | no | Quote the HTTP header values of the HTTP response (e.g. a synchronous MDN). Default `false`. Deprecated since v6.3.3 and will be removed, as quoting the whole header value creates invalid HTTP headers. |
 
 The non-servlet `AS2ReceiverModule` additionally supports `port` (the port to listen on) and `address` (the address to bind to).
 

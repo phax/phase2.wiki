@@ -1,6 +1,7 @@
 v6.3.3 - work in progress
 * `CPhase2Version` now reads the version via `BuildVersionInfo` from ph-commons
-* Requires at least ph-commons 12.9.2
+* Requires at least ph-commons 12.9.3
+* Deprecated the quoting of HTTP header values for removal, following ph-commons 12.9.3. Quoting the whole header value creates invalid values for most structured headers (RFC 9110, section 5.6.4). This affects the module attribute `quoteheadervalues`, `AbstractHttpSenderModule`/`AbstractActiveNetModule.is/setQuoteHeaderValues`, `AS2ClientSettings.is/setQuoteHeaderValues` and the constructors with a `bQuoteHeaderValues` parameter of `AS2HttpHeaderSetter`, `AS2HttpResponseHandlerSocket` and `AS2OutputStreamCreatorHttpServletResponse`. New constructors without that parameter were added.
 
 v6.3.2 - 2026-11-14
 * Added the new artefact `com.helger.phase2:phase2-bom` as the BOM (Bill of Materials) for all phase2 artefacts. It should be used instead of `phase2-parent-pom` for importing.
